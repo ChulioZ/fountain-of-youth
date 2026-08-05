@@ -1,0 +1,70 @@
+name: Term submission
+description: Suggest a slang term, or tell us one we listed is dead
+title: "[term] "
+labels: ["term"]
+body:
+  - type: input
+    id: term
+    attributes:
+      label: The term
+      placeholder: "6-7"
+    validations:
+      required: true
+
+  - type: textarea
+    id: meaning
+    attributes:
+      label: What does it mean?
+      description: Plain English. No slang in the definition.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: youth_status
+    attributes:
+      label: Do young people actually still say this?
+      options:
+        - "live — yes, currently in use"
+        - "fading — on the way out"
+        - "dead — nobody says this anymore"
+        - "no idea"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: adult_read
+    attributes:
+      label: How would it land on someone over 30?
+      description: The gap between this and the answer above is the whole joke.
+      options:
+        - "cutting-edge — they'd think it's brand new"
+        - "current — they've heard it, sounds modern"
+        - "dated — they know it's old"
+        - "unknown — they'd have no idea what it means"
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Example sentence
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Evidence
+      description: >
+        A link, a post, a thread — anything datable. "I'm 17 and nobody says
+        this" is valid evidence, but link something if you can.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: policy
+    attributes:
+      label: Content policy
+      options:
+        - label: This is not a slur and does not have a bigoted origin
+          required: true

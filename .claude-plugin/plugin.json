@@ -1,0 +1,21 @@
+{
+  "name": "fountain-of-youth",
+  "displayName": "Fountain of Youth",
+  "version": "0.1.0",
+  "description": "Youth-slang skills for Claude Code: rewrite text into teen-speak, decode slang you don't understand, and calibrate exactly how cringe you want to sound.",
+  "author": {
+    "name": "ChulioZ",
+    "url": "https://github.com/ChulioZ"
+  },
+  "homepage": "https://github.com/ChulioZ/fountain-of-youth",
+  "repository": "https://github.com/ChulioZ/fountain-of-youth",
+  "license": "MIT",
+  "keywords": [
+    "slang",
+    "gen-z",
+    "humor",
+    "translation",
+    "jugendsprache",
+    "claude-code"
+  ]
+}

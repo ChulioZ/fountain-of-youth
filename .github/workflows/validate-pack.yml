@@ -1,0 +1,21 @@
+name: Validate pack
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "data/**"
+      - "scripts/validate_pack.py"
+      - ".github/workflows/validate-pack.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate pack.json and patterns.json
+        run: python3 scripts/validate_pack.py

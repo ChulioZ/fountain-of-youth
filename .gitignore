@@ -1,0 +1,13 @@
+# Working files from pack builds — never commit raw scrape output
+data/.work/
+*.tmp
+*.raw.json
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
