@@ -10,12 +10,21 @@ Explain a slang term plainly, and say honestly whether using it would embarrass 
 
 ## Lookup order
 
-**1. The pack.** Read `${CLAUDE_SKILL_DIR}/../../data/pack.json` (English) or `pack.de.json` (German) — check both if you can't tell which the term belongs to, since several appear in both. If the term is there, you have a definition, both status axes, sourcing and a date. Answer from that, in the language the user asked in.
+```!
+cd "${CLAUDE_SKILL_DIR}/../../data" 2>/dev/null && echo "PACK_DIR=$(pwd)" || echo "PACK_DIR=NOT_FOUND"
+cd "${CLAUDE_SKILL_DIR}/../../skills/slang-pack/scripts" 2>/dev/null && echo "PROBE=$(pwd)/probe.py" || echo "PROBE=NOT_FOUND"
+```
+
+**1. The pack.** Those are real resolved paths. Read `pack.json` (English) or `pack.de.json` (German) from `PACK_DIR` — check both if you can't tell which the term belongs to, since several appear in both. If the term is there, you have a definition, both status axes, sourcing and a date. Answer from that, in the language the user asked in.
+
+If `PACK_DIR=NOT_FOUND`, skip straight to step 2 and say the local pack was unavailable.
 
 **2. Live, on a miss.** The pack is curated and therefore small, while people ask about exactly the long-tail terms it won't have. A miss is normal, not a failure. Probe it:
 
+Run the probe at the `PROBE` path resolved above:
+
 ```bash
-python3 ${CLAUDE_SKILL_DIR}/../../skills/slang-pack/scripts/probe.py --defs "<term>"
+python3 <PROBE> --defs "<term>"
 ```
 
 For a German term the probe is much weaker — Urban Dictionary is English-only and `de.wiktionary` doesn't implement the definition endpoint at all (it answers 501, which the script reports as `n/a` rather than a misleading "not found"). Lean on dated search results and the Jugendwort shortlists instead.

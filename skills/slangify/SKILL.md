@@ -8,9 +8,15 @@ allowed-tools: Read
 
 Rewrite the user's text in youth register, preserving meaning.
 
-Load both:
-- the vocabulary pack for the locale (see below), banded by age
-- `${CLAUDE_SKILL_DIR}/../../data/patterns.json` — constructions and register rules
+## Data files
+
+```!
+cd "${CLAUDE_SKILL_DIR}/../../data" 2>/dev/null && { echo "PACK_DIR=$(pwd)"; ls -1 pack*.json patterns.json; } || echo "PACK_DIR=NOT_FOUND"
+```
+
+Those are real resolved paths, listed above. Read `patterns.json` and the pack matching the input language.
+
+**If `PACK_DIR=NOT_FOUND`, or a Read fails, stop and tell the user the pack could not be loaded.** Do not produce a rewrite from memory. Sourced, dated, banded vocabulary is the entire point of this skill — improvised slang is exactly the failure mode it exists to prevent, and it is indistinguishable from working output to the person reading it.
 
 ## Locale
 
@@ -18,12 +24,14 @@ Load both:
 
 | Input | Pack |
 | :--- | :--- |
-| English | `${CLAUDE_SKILL_DIR}/../../data/pack.json` |
-| German | `${CLAUDE_SKILL_DIR}/../../data/pack.de.json` |
+| English | `pack.json` |
+| German | `pack.de.json` |
 
 An explicit `de` or `en` in the invocation overrides the detection. For any other language, say the pack doesn't cover it yet rather than improvising — and mention that adding one is a PR.
 
 `patterns.json` is English-shaped. Its `register_rules` (lowercase, no terminal period, dropped hedges, reaction before fact) carry over to German fine; the `patterns` themselves mostly do not. Don't force an English construction onto a German sentence.
+
+Every slang term in the output must come from the loaded pack. If the pack is thin for what you need, use fewer terms — correct register with sparse vocabulary is the better output anyway, and it's honest.
 
 ## Two dials
 

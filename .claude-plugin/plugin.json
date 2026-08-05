@@ -1,7 +1,7 @@
 {
   "name": "fountain-of-youth",
   "displayName": "Fountain of Youth",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Youth-slang skills for Claude Code: rewrite text into teen-speak, decode slang you don't understand, and calibrate exactly how cringe you want to sound.",
   "author": {
     "name": "ChulioZ",

@@ -10,7 +10,13 @@ allowed-tools: WebSearch, WebFetch, Bash, Read, Write, Edit, Glob
 
 You are rebuilding `data/pack.json` — the vocabulary layer every other skill in this plugin reads. Quality here determines quality everywhere else.
 
-Read [`data/SCHEMA.md`](../../data/SCHEMA.md) before starting. Read [`reference.md`](reference.md) for the source playbook and the search angles.
+```!
+cd "${CLAUDE_SKILL_DIR}/../.." 2>/dev/null && { echo "PLUGIN_ROOT=$(pwd)"; ls -1 data/; } || echo "PLUGIN_ROOT=NOT_FOUND"
+```
+
+That is the real resolved plugin root. All paths below are relative to it. If it says `NOT_FOUND`, stop — you cannot write the pack without knowing where it lives.
+
+Read `data/SCHEMA.md` before starting, and [`reference.md`](reference.md) for the source playbook and the search angles.
 
 **Default scope:** refresh the English pack (`data/pack.json`) and add what's new. If the user names a locale, work on that pack instead — German lives in `data/pack.de.json` and has its own source playbook in [`reference.md`](reference.md). A new locale means a new `data/pack.<locale>.json`; the validator picks it up automatically.
 

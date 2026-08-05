@@ -8,7 +8,13 @@ allowed-tools: Read
 
 Rate text on how much a teenager would wince, and say exactly which parts caused it.
 
-Read `patterns.json` plus the pack matching the input language: `${CLAUDE_SKILL_DIR}/../../data/pack.json` for English, `pack.de.json` for German.
+```!
+cd "${CLAUDE_SKILL_DIR}/../../data" 2>/dev/null && { echo "PACK_DIR=$(pwd)"; ls -1 pack*.json patterns.json; } || echo "PACK_DIR=NOT_FOUND"
+```
+
+Those are real resolved paths. Read `patterns.json` plus the pack matching the input language — `pack.json` for English, `pack.de.json` for German.
+
+**If `PACK_DIR=NOT_FOUND` or a Read fails, say so and stop.** A score invented from memory looks identical to a real one and is worth nothing — the citations (band, peak period) are the whole product here.
 
 ## What causes cringe
 

@@ -10,7 +10,13 @@ Turn slang-heavy text into plain English that a confused adult can act on.
 
 ## How
 
-Read the vocabulary pack matching the input language — `${CLAUDE_SKILL_DIR}/../../data/pack.json` for English, `pack.de.json` for German — and `patterns.json` for constructions. Recognising `not me {verb}ing` as a self-deprecating admission matters as much as knowing what `cooked` means. Answer in the same language as the input.
+```!
+cd "${CLAUDE_SKILL_DIR}/../../data" 2>/dev/null && { echo "PACK_DIR=$(pwd)"; ls -1 pack*.json patterns.json; } || echo "PACK_DIR=NOT_FOUND"
+```
+
+Those are real resolved paths. Read the pack matching the input language — `pack.json` for English, `pack.de.json` for German — plus `patterns.json` for constructions. Recognising `not me {verb}ing` as a self-deprecating admission matters as much as knowing what `cooked` means. Answer in the same language as the input.
+
+If `PACK_DIR=NOT_FOUND`, say so. You can still decode common terms from general knowledge here — unlike the other skills, an approximate translation is genuinely useful — but flag that the pack was unavailable so nobody mistakes a guess for a sourced answer.
 
 For terms in neither file, use [`/explain-this`](../explain-this/SKILL.md)'s lookup path rather than guessing.
 
