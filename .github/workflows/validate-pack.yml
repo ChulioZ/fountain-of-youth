@@ -4,10 +4,6 @@ on:
   push:
     branches: [main]
   pull_request:
-    paths:
-      - "data/**"
-      - "scripts/validate_pack.py"
-      - ".github/workflows/validate-pack.yml"
 
 jobs:
   validate:
