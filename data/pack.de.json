@@ -1,25 +1,27 @@
 {
   "meta": {
-    "checked": "2026-08-05",
+    "checked": "2026-08-10",
     "locale": "de",
-    "term_count": 33
+    "term_count": 100
   },
   "terms": [
     {
       "term": "67",
       "meaning": "Eine Zahl ohne feste Bedeutung, die als Insider-Code gerufen wird.",
       "pos": "interjection",
-      "youth_status": "dead",
+      "youth_status": "fading",
       "adult_read": "cutting-edge",
       "band": "cringe-zone",
       "example": "hab gefragt wie lange der build braucht und jemand ruft nur 67",
       "sources": [
         "https://www.simon-schnetzer.com/blog/jugendwoerter-2026",
-        "https://www.zdfheute.de/panorama/jugendwort-2026-langenscheidt-100.html"
+        "https://www.zdfheute.de/panorama/jugendwort-2026-langenscheidt-100.html",
+        "https://www.langenscheidt.com/presse/jugendwort-des-jahres-2026-das-sind-die-top-10-von-langenscheidt",
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2025-10",
-      "notes": "Identisch mit dem englischen 6-7. Steht 2026 auf der Shortlist, obwohl Jugendliche es bereits als nervig bezeichnen."
+      "notes": "Identisch mit dem englischen 6-7. Steht 2026 auf der Shortlist und war 2025 bereits österreichisches Jugendwort. Jugendliche nennen es genervt, sagen es aber weiter — daher fading statt dead."
     },
     {
       "term": "akh",
@@ -31,9 +33,55 @@
       "example": "akh, der build läuft schon wieder nicht",
       "sources": [
         "https://quillbot.com/de/blog/jugendsprache/jugendwort-2026/",
-        "https://www.mrjugendarbeit.com/jugendsprache-woerterbuch-slang/"
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
       ],
-      "checked": "2026-08-05"
+      "checked": "2026-08-10"
+    },
+    {
+      "term": "akkurat",
+      "meaning": "Zustimmung: genau so, stimmt.",
+      "pos": "interjection",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "akkurat, der bug lag wirklich am cache",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/",
+        "https://quillbot.com/de/blog/jugendsprache/jugendwort-2026/"
+      ],
+      "checked": "2026-08-10",
+      "notes": "Ein altes Bildungssprache-Wort, das die Jugendsprache als reines Zustimmungssignal neu besetzt hat."
+    },
+    {
+      "term": "Arschfax",
+      "meaning": "Das Etikett der Unterhose, das hinten aus der Hose schaut.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "den ganzen standup mit arschfax dagestanden",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2010-11",
+      "notes": "Platz 2 beim Jugendwort 2010."
+    },
+    {
+      "term": "auf Lock",
+      "meaning": "Entspannt, ohne Stress.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "der freitagsrelease lief komplett auf lock",
+      "sources": [
+        "https://quillbot.com/de/blog/jugendsprache/auf-lock/",
+        "https://studyflix.de/deutsch/auf-lock-bedeutung-8472"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-10",
+      "notes": "Stand 2023 auf der Jugendwort-Shortlist. Kurzform von 'auf locker'."
     },
     {
       "term": "Aura",
@@ -45,11 +93,12 @@
       "example": "minus tausend aura für diesen commit",
       "sources": [
         "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)",
-        "https://www.simon-schnetzer.com/blog/jugendwoerter-2026"
+        "https://www.simon-schnetzer.com/blog/jugendwoerter-2026",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2024-10",
-      "notes": "Jugendwort des Jahres 2024. Die Auszeichnung ist zuverlässig der Moment, ab dem ein Wort unter Jugendlichen erledigt ist."
+      "notes": "Jugendwort des Jahres 2024. Die Auszeichnung ist zuverlässig der Moment, ab dem ein Wort unter Jugendlichen erledigt ist. Im Englischen ist aura weiterhin lebendig — ein Beispiel dafür, dass sich derselbe Begriff je nach Sprachraum unterschiedlich schnell abnutzt."
     },
     {
       "term": "Babo",
@@ -67,6 +116,142 @@
       "notes": "Jugendwort des Jahres 2013."
     },
     {
+      "term": "Baddie",
+      "meaning": "Selbstbewusste, gut aussehende Person.",
+      "pos": "noun",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "kommt zum standup wie ein baddie",
+      "sources": [
+        "https://quillbot.com/de/blog/jugendsprache/jugendwort-2026/",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-06"
+    },
+    {
+      "term": "bae",
+      "meaning": "Feste Freundin oder beste Freundin, aus 'before anyone else'.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "mein bae hat den fix reviewt",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2016-11",
+      "notes": "Platz 2 beim Jugendwort 2016."
+    },
+    {
+      "term": "Bestie",
+      "meaning": "Beste Freundin oder bester Freund.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "bestie hat mir den merge-konflikt gelöst",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2022-06",
+      "notes": "Aus dem Englischen. Inzwischen so weit im Werbedeutsch angekommen, dass es unter Jugendlichen ironisch klingt."
+    },
+    {
+      "term": "bodenlos",
+      "meaning": "Unfassbar — je nach Kontext im Guten wie im Schlechten.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "der release lief bodenlos",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2022-10",
+      "notes": "Platz 2 beim Jugendwort 2022. Die Doppeldeutigkeit war schon damals der Hauptkritikpunkt."
+    },
+    {
+      "term": "Boomer",
+      "meaning": "Jemand aus einer älteren Generation, der etwas nicht versteht.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "'schick mir das per fax' — okay boomer",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2020-11",
+      "notes": "Österreichisches Jugendwort 2020. Der Höhepunkt war die Phrase 'ok boomer' Ende 2019."
+    },
+    {
+      "term": "Brainrot",
+      "meaning": "Inhalte, die das Gehirn beim Scrollen zermürben.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "die letzten commit messages sind reiner brainrot",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2024-11",
+      "notes": "Oxford-Wort des Jahres 2024 im Englischen. Im Deutschen inzwischen eher eine neutrale Kategorie für Online-Inhalte als ein Werturteil."
+    },
+    {
+      "term": "Brakka",
+      "meaning": "Hose. Kommt fast nur mit einem Adjektiv davor vor.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "im homeoffice reicht auch die normale brakka",
+      "sources": [
+        "https://www.w24.at/News/2023/11/Delulu-goofy-oder-normale-Brakka",
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-11",
+      "notes": "Österreichisches Jugendwort 2023, aus einem TikTok-Video. Außerhalb Österreichs praktisch unbekannt."
+    },
+    {
+      "term": "Brate",
+      "meaning": "Bruder, Kumpel. Aus dem Serbokroatischen.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "brate, der branch ist seit märz offen",
+      "sources": [
+        "https://www.giga.de/tech/jugendwort-2026-die-top-10-stehen-fest-jetzt-fuer-euren-favoriten-abstimmen--01KHV0EYBTCNZEHT9395QPZC49"
+      ],
+      "checked": "2026-08-10",
+      "notes": "Wurde für das Jugendwort 2026 eingereicht, hat es aber nicht in die Top 10 geschafft — bislang also ohne den üblichen Presse-Zyklus."
+    },
+    {
+      "term": "Bubatz",
+      "meaning": "Cannabis, meist ein Joint.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "wann build fertig? wann bubatz legal?",
+      "sources": [
+        "https://www.familie.de/artikel/was-bedeutet-bubatz-das-ist-mit-dem-jugendwort-gemeint--rffxqw9r7v",
+        "https://www.comicschau.de/news/wann-bubatz-legal-meme-erklaert-579186/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2022-08",
+      "notes": "Durch die Frage 'Wann Bubatz legal?' an Cem Özdemir zum Meme geworden. Mit der tatsächlichen Legalisierung 2024 verlor der Witz seine Pointe."
+    },
+    {
       "term": "checkst du",
       "meaning": "Verstehst du? Als rhetorische Nachfrage angehängt.",
       "pos": "phrase",
@@ -78,9 +263,39 @@
         "https://www.langenscheidt.com/jugendwort-des-jahres-2025",
         "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2025-10",
       "notes": "Platz 3 beim Jugendwort 2025."
+    },
+    {
+      "term": "chopped",
+      "meaning": "Fix und fertig, am Boden zerstört.",
+      "pos": "adj",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "nach drei stunden merge-konflikt bin ich chopped",
+      "sources": [
+        "https://quillbot.com/de/blog/jugendsprache/chopped/",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "notes": "Hat im Deutschen die Bedeutung 'erledigt' angenommen; die englische Nebenbedeutung 'hässlich' wird hier kaum verwendet."
+    },
+    {
+      "term": "Cooked",
+      "meaning": "Erledigt, chancenlos.",
+      "pos": "adj",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "wenn der test rot bleibt sind wir cooked",
+      "sources": [
+        "https://quillbot.com/de/blog/jugendsprache/jugendwort-2026/",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2024-09"
     },
     {
       "term": "crashout",
@@ -92,11 +307,13 @@
       "example": "noch ein merge conflict und ich hab einen crashout",
       "sources": [
         "https://www.simon-schnetzer.com/blog/jugendwoerter-2026",
-        "https://www.zdfheute.de/panorama/jugendwort-2026-langenscheidt-100.html"
+        "https://www.zdfheute.de/panorama/jugendwort-2026-langenscheidt-100.html",
+        "https://www.langenscheidt.com/presse/jugendwort-des-jahres-2026-das-sind-die-top-10-von-langenscheidt",
+        "https://www.bundjugend.de/bundesjugendwort/"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2026-07",
-      "notes": "Direkt aus dem Englischen übernommen. Steht 2026 auf der Jugendwort-Shortlist."
+      "notes": "Direkt aus dem Englischen übernommen. Steht 2026 sowohl auf der Langenscheidt-Shortlist als auch auf dem alternativen Bundesjugendwort-Zettel."
     },
     {
       "term": "cringe",
@@ -112,6 +329,22 @@
       "checked": "2026-08-05",
       "peaked": "2021-10",
       "notes": "Jugendwort des Jahres 2021. Inzwischen vollständig im Alltagsdeutsch angekommen."
+    },
+    {
+      "term": "Darf er so",
+      "meaning": "Ungläubige Nachfrage bei einer dreisten Aktion.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "hat direkt auf main gepusht. darf er so?",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/",
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-10",
+      "notes": "Kandidat beim Jugendwort 2023."
     },
     {
       "term": "das crazy",
@@ -130,6 +363,22 @@
       "notes": "Jugendwort des Jahres 2025. Presseberichterstattung folgte sofort, und damit der Tod unter Jugendlichen."
     },
     {
+      "term": "delulu",
+      "meaning": "Wahnhaft optimistisch, meist über sich selbst.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "delulu zu glauben dass das noch heute durchgeht",
+      "sources": [
+        "https://www.giga.de/tech/jugendwort-2026-die-top-10-stehen-fest-jetzt-fuer-euren-favoriten-abstimmen--01KHV0EYBTCNZEHT9395QPZC49",
+        "https://quillbot.com/de/blog/jugendsprache/jugendwort-2026/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-07",
+      "notes": "2026 zur Wahl eingereicht, aber nicht nominiert — im Deutschen ist es später angekommen und damit auch später gestorben."
+    },
+    {
       "term": "Digga",
       "meaning": "Kumpel, Alter. Ursprünglich aus Hamburg.",
       "pos": "noun",
@@ -139,10 +388,12 @@
       "example": "digga das deployment ist durch",
       "sources": [
         "https://www.simon-schnetzer.com/blog/jugendwoerter-2026",
-        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)",
+        "https://www.langenscheidt.com/presse/jugendwort-des-jahres-2026-das-sind-die-top-10-von-langenscheidt",
+        "https://www.giga.de/tech/jugendwort-2026-die-top-10-stehen-fest-jetzt-fuer-euren-favoriten-abstimmen--01KHV0EYBTCNZEHT9395QPZC49"
       ],
-      "checked": "2026-08-05",
-      "notes": "Bemerkenswert langlebig — seit den Neunzigern durchgehend in Gebrauch, was für Jugendsprache extrem selten ist."
+      "checked": "2026-08-10",
+      "notes": "Bemerkenswert langlebig — seit den Neunzigern durchgehend in Gebrauch und 2026 erneut nominiert, ohne dass die Nominierung ihm etwas anhaben konnte. Die Presse nennt es inzwischen selbst einen Dauerbrenner."
     },
     {
       "term": "Du bist gut genug",
@@ -155,7 +406,7 @@
       "sources": [
         "https://www.simon-schnetzer.com/blog/jugendwoerter-2026"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2026-07",
       "notes": "Aus einem KitschKrieg-Track mit Shirin David, viral auf TikTok."
     },
@@ -173,6 +424,21 @@
       "checked": "2026-08-05",
       "peaked": "2018-11",
       "notes": "Jugendwort des Jahres 2018. Eines der wenigen, die es in den Alltagswortschatz geschafft haben."
+    },
+    {
+      "term": "Flexen",
+      "meaning": "Mit etwas angeben.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "flext mit seiner testabdeckung im standup",
+      "sources": [
+        "https://studyflix.de/deutsch/jugendsprache-6048",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2019-06"
     },
     {
       "term": "fly sein",
@@ -205,6 +471,111 @@
       "notes": "Das allererste Jugendwort des Jahres, 2008."
     },
     {
+      "term": "gediegen",
+      "meaning": "Super, cool, entspannt.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "das review war richtig gediegen",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2013-11",
+      "notes": "Platz 3 beim Jugendwort 2013. Die Jugendsprache hatte die Bedeutung des alten Wortes komplett gedreht."
+    },
+    {
+      "term": "gegronkht",
+      "meaning": "Danebengegangen, verunglückt.",
+      "pos": "adj",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "das deployment ist komplett gegronkht",
+      "sources": [
+        "https://www.giga.de/tech/gegronkht-was-bedeutet-das-jugendwort--01JXMGTP9RKJWJGG8Y5S7CPDT4",
+        "https://www.giga.de/tech/jugendwort-2026-die-top-10-stehen-fest-jetzt-fuer-euren-favoriten-abstimmen--01KHV0EYBTCNZEHT9395QPZC49"
+      ],
+      "checked": "2026-08-10",
+      "notes": "Vom Let's-Play-Kanal Gronkh abgeleitet. Rein deutsche Bildung, in der Gaming-Szene entstanden und außerhalb davon unbekannt."
+    },
+    {
+      "term": "Geringverdiener",
+      "meaning": "Spöttische Beleidigung, aus einem Meme.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "wer noch ohne CI deployed ist ein geringverdiener",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2021-10",
+      "notes": "Kandidat beim Jugendwort 2021. Mit Einkommen hat der Spott nichts zu tun."
+    },
+    {
+      "term": "Ghosting",
+      "meaning": "Kontakt ohne Erklärung komplett abbrechen.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "der reviewer macht seit dienstag ghosting",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2018-06",
+      "notes": "Längst in Ratgebern und Zeitungsartikeln angekommen, was das sichere Zeichen für das Ende der Jugendsprache-Karriere ist."
+    },
+    {
+      "term": "Glow-up",
+      "meaning": "Deutlich sichtbare Verbesserung.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "die doku hatte einen echten glow-up",
+      "sources": [
+        "https://studyflix.de/deutsch/jugendsprache-6048",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2021-06"
+    },
+    {
+      "term": "glucosehaltig",
+      "meaning": "Süß.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "die dankesnachricht im ticket war glucosehaltig",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2018-11",
+      "notes": "Platz 2 beim Jugendwort 2018. Ein gutes Beispiel für die Kritik, dass die Shortlist Wörter enthält, die niemand je gesagt hat."
+    },
+    {
+      "term": "Gommemode",
+      "meaning": "Unbesiegbar, unantastbar.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "mit dem neuen linter sind wir im gommemode",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2022-10",
+      "notes": "Kandidat beim Jugendwort 2022, vom Minecraft-Kanal GommeHD abgeleitet."
+    },
+    {
       "term": "goofy",
       "meaning": "Tollpatschig, albern.",
       "pos": "adj",
@@ -231,7 +602,7 @@
         "https://www.langenscheidt.com/jugendwort-des-jahres-2025",
         "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2025-10",
       "notes": "Platz 2 beim Jugendwort 2025. Der ursprüngliche Kontext ist deutlich derber als die Alltagsverwendung.",
       "avoid": true
@@ -248,8 +619,38 @@
         "https://www.simon-schnetzer.com/blog/jugendwoerter-2026",
         "https://www.zdfheute.de/panorama/jugendwort-2026-langenscheidt-100.html"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2026-07"
+    },
+    {
+      "term": "guttenbergen",
+      "meaning": "Abschreiben, plagiieren.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "die hälfte der doku ist von stackoverflow geguttenbergt",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2011-11",
+      "notes": "Platz 3 beim Jugendwort 2011, nach der Plagiatsaffäre um Karl-Theodor zu Guttenberg. Ohne diesen Skandal heute unverständlich."
+    },
+    {
+      "term": "Gönn dir",
+      "meaning": "Viel Spaß damit, genehmige es dir.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "zwei wochen urlaub nach dem release? gönn dir",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2014-11",
+      "notes": "Platz 2 beim Jugendwort 2014."
     },
     {
       "term": "hartzen",
@@ -267,6 +668,52 @@
       "notes": "Jugendwort des Jahres 2009. Bezug auf Hartz IV, das es inzwischen nicht mehr gibt."
     },
     {
+      "term": "Hayvan",
+      "meaning": "Jemand, der sich wild oder ungehobelt benimmt. Türkisch für 'Tier'.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "hat den branch ohne rücksprache gelöscht, hayvan",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2014-11",
+      "notes": "Platz 3 beim Jugendwort 2014. Je nach Ton beleidigend oder anerkennend."
+    },
+    {
+      "term": "Heast",
+      "meaning": "Anrede oder Verstärkung, etwa 'hör mal'.",
+      "pos": "interjection",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "heast, wer hat den server neu gestartet",
+      "sources": [
+        "https://www.giga.de/tech/heast-was-bedeutet-das-jugendwort--01JEDVFGNASFVCTFR9PKRV41RP",
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "notes": "Österreichisches Jugendwort 2024, vor allem im Wiener Raum. Wie Digga kein Trendwort, sondern seit Jahrzehnten stabiler Wortschatz."
+    },
+    {
+      "term": "Hölle nein",
+      "meaning": "Klare Ablehnung.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "freitag um 17 uhr deployen? hölle nein",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/",
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2024-10",
+      "notes": "Kandidat beim Jugendwort 2024. Wörtliche Übersetzung von 'hell no', und der Witz besteht genau in dieser Holprigkeit."
+    },
+    {
       "term": "I bims",
       "meaning": "Ich bin's, absichtlich falsch geschrieben.",
       "pos": "phrase",
@@ -280,6 +727,81 @@
       "checked": "2026-08-05",
       "peaked": "2017-11",
       "notes": "Jugendwort des Jahres 2017. Der Höhepunkt der Vong-Sprache."
+    },
+    {
+      "term": "isso",
+      "meaning": "Zustimmung: ist so, stimmt genau.",
+      "pos": "interjection",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "'freitags wird nicht deployed' — isso",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2016-11",
+      "notes": "Platz 3 beim Jugendwort 2016. Das heutige Äquivalent ist akkurat."
+    },
+    {
+      "term": "Kabinenparty",
+      "meaning": "Feier in der Umkleidekabine nach einem Spiel.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "nach dem erfolgreichen release gab es eine kabinenparty",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2010-11",
+      "notes": "Österreichisches Jugendwort 2010."
+    },
+    {
+      "term": "Kerl*in",
+      "meaning": "Geschlechtsneutrale Anrede unter Freunden, ironisch gemeint.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "kerl*in, das ticket war doch schon zu",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/",
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-10",
+      "notes": "Kandidat beim Jugendwort 2023. Der Witz liegt darin, ein betont maskulines Wort zu gendern."
+    },
+    {
+      "term": "Kranich",
+      "meaning": "Allzweckwort ohne feste Bedeutung, vor allem auf X gebraucht.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "der sprint ist vorbei, kranich",
+      "sources": [
+        "https://www.giga.de/tech/jugendwort-2026-die-top-10-stehen-fest-jetzt-fuer-euren-favoriten-abstimmen--01KHV0EYBTCNZEHT9395QPZC49"
+      ],
+      "checked": "2026-08-10",
+      "notes": "2026 zur Wahl eingereicht, nicht nominiert. Bedeutung bewusst leer — der Witz ist, dass niemand erklären kann, was gemeint ist."
+    },
+    {
+      "term": "leider geil",
+      "meaning": "Eigentlich schlecht, aber trotzdem unwiderstehlich.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "hotfix direkt auf prod, leider geil",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2012-11",
+      "notes": "Österreichisches Jugendwort 2012, aus einem Deichkind-Song von 2010."
     },
     {
       "term": "lost",
@@ -297,6 +819,22 @@
       "notes": "Jugendwort des Jahres 2020."
     },
     {
+      "term": "lowkey",
+      "meaning": "Ein bisschen, insgeheim.",
+      "pos": "adv",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "lowkey froh dass das meeting ausgefallen ist",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/",
+        "https://quillbot.com/de/blog/jugendsprache/jugendwort-2026/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2025-06",
+      "notes": "Im Englischen längst erledigt, im Deutschen erst 2025 breit angekommen — solche Verzögerungen sind der Normalfall bei Lehnwörtern."
+    },
+    {
       "term": "Läuft bei dir",
       "meaning": "Anerkennung: bei dir läuft es gut.",
       "pos": "phrase",
@@ -312,6 +850,21 @@
       "notes": "Jugendwort des Jahres 2014."
     },
     {
+      "term": "Macher",
+      "meaning": "Jemand, der Dinge ohne Zögern umsetzt.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "hat das ticket einfach zugemacht, echter macher",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2022-10",
+      "notes": "Platz 3 beim Jugendwort 2022. Ein ganz normales deutsches Wort, das nur kurz als Jugendwort galt."
+    },
+    {
       "term": "Macker",
       "meaning": "Freund, Kumpel oder Crush. Liebevoll oder ironisch.",
       "pos": "noun",
@@ -323,9 +876,148 @@
         "https://www.simon-schnetzer.com/blog/jugendwoerter-2026",
         "https://www.zdfheute.de/panorama/jugendwort-2026-langenscheidt-100.html"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2026-07",
       "notes": "Ein altes Wort, das die Jugendsprache neu besetzt hat."
+    },
+    {
+      "term": "Mehrzweckeier",
+      "meaning": "Protestwort gegen die Bundesregierung, aus einem Demo-Spruch entstanden.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "cutting-edge",
+      "band": "live",
+      "example": "in der retro kam nur mehrzweckeier als feedback",
+      "sources": [
+        "https://www.bundjugend.de/bundesjugendwort/",
+        "https://stuttgart.t-online.de/region/stuttgart/id_101364884/jugendwort-2026-darum-streicht-verlag-aus-stuttgart-mehrzweckeier-.html",
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2026-06",
+      "notes": "Von Langenscheidt aus der Top 10 gestrichen, weil es auf eine Kampagne zurückgeht und eine namentliche Beleidigung enthält. Die BUNDjugend hat daraufhin ein alternatives Bundesjugendwort ausgerufen. Als persönliche Beleidigung gegen eine reale Person hier nur dokumentiert, nicht zur Verwendung.",
+      "avoid": true
+    },
+    {
+      "term": "merkeln",
+      "meaning": "Nichts tun, keine Entscheidung treffen.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "die entscheidung über das framework wird seit märz gemerkelt",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2015-11",
+      "notes": "Platz 2 beim Jugendwort 2015. Seit dem Ende der Kanzlerschaft 2021 nur noch historisch verständlich."
+    },
+    {
+      "term": "Mid",
+      "meaning": "Mittelmäßig, enttäuschend.",
+      "pos": "adj",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "das neue dashboard ist ehrlich gesagt mid",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2022-06"
+    },
+    {
+      "term": "Mittwoch",
+      "meaning": "Anspielung auf ein wöchentlich wiederkehrendes Internet-Meme.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "es ist mittwoch, meine kerle — der build ist grün",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2021-10",
+      "notes": "Kandidat beim Jugendwort 2021, aus dem Frosch-Meme 'Es ist Mittwoch, meine Kerle'."
+    },
+    {
+      "term": "Monte man yes",
+      "meaning": "Bejahung mit Nachdruck, aus einem Twitch-Clip.",
+      "pos": "phrase",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "läuft der build durch? monte man yes",
+      "sources": [
+        "https://www.comicschau.de/news/monte-man-yes-meme-tiktok-herkunft-707022/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2026-05",
+      "notes": "Aus einem viralen Twitch-Moment. Sehr jung und sehr plattformgebunden — außerhalb von Twitch und TikTok versteht es niemand."
+    },
+    {
+      "term": "moruk",
+      "meaning": "Alter, Kumpel. Aus dem Türkischen.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "moruk, das ticket war seit märz offen",
+      "sources": [
+        "https://www.berlitz.com/de-de/blog/deutsche-jugendsprache",
+        "https://kulturshaker.de/kiezdeutsch/",
+        "https://online-lernen.levrai.de/deutsch-uebungen/jugendsprache/10_wallah_jallah_lan_moruk_uebungen.htm"
+      ],
+      "checked": "2026-08-10",
+      "notes": "Fester Bestandteil des Kiezdeutschen, kein Trendwort. Solche Lehnwörter altern deutlich langsamer als TikTok-Vokabular."
+    },
+    {
+      "term": "napflixen",
+      "meaning": "Während eines Films einschlafen.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "beim onboarding-video weggenapflixt",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2017-11",
+      "notes": "Platz 2 beim Jugendwort 2017."
+    },
+    {
+      "term": "Nein Pascal, ich denke nicht",
+      "meaning": "Betont förmliche Ablehnung.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "'können wir das schnell hotfixen?' nein pascal, ich denke nicht",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/",
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2024-10",
+      "notes": "Kandidat beim Jugendwort 2024, aus einem TikTok-Sound."
+    },
+    {
+      "term": "nicht so deep",
+      "meaning": "Halb so wild, nimm es nicht so ernst.",
+      "pos": "phrase",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "war nur ein typo im changelog, nicht so deep",
+      "sources": [
+        "https://www.comicschau.de/news/nicht-so-deep-bedeutung-jugendwort-698556/",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "notes": "Wurde 2025 als Kandidat für das Jugendwort gehandelt, kam aber nie auf die Liste — und ist genau deshalb noch in Gebrauch."
     },
     {
       "term": "Niveaulimbo",
@@ -343,6 +1035,53 @@
       "notes": "Jugendwort des Jahres 2010."
     },
     {
+      "term": "NPC",
+      "meaning": "Jemand, der sich völlig passiv und vorhersehbar verhält.",
+      "pos": "noun",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "im architektur-meeting sitze ich nur als npc dabei",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-10",
+      "notes": "Platz 3 beim Jugendwort 2023. Aus dem Gaming: der Nicht-Spieler-Charakter."
+    },
+    {
+      "term": "Ohio",
+      "meaning": "Seltsam, unheimlich, nicht ganz richtig.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "diese pipeline-konfiguration ist einfach ohio",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-06",
+      "notes": "Aus einer Meme-Reihe, in der in Ohio grundsätzlich Absurdes passiert. Mit dem Bundesstaat hat es nichts zu tun."
+    },
+    {
+      "term": "Oida",
+      "meaning": "Alter. Anrede, Ausruf und Füllwort zugleich.",
+      "pos": "interjection",
+      "youth_status": "live",
+      "adult_read": "dated",
+      "band": "live",
+      "example": "oida, der test läuft seit vierzig minuten",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)",
+        "https://www.giga.de/tech/heast-was-bedeutet-das-jugendwort--01JEDVFGNASFVCTFR9PKRV41RP"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2018-11",
+      "notes": "Österreichisches Jugendwort 2018, aber im Osten Österreichs längst Alltagssprache aller Altersgruppen. Erwachsene finden es deshalb eher altbekannt als modern."
+    },
+    {
       "term": "Peak",
       "meaning": "Das Beste vom Besten, der absolute Höhepunkt.",
       "pos": "adj",
@@ -354,7 +1093,7 @@
         "https://www.simon-schnetzer.com/blog/jugendwoerter-2026",
         "https://quillbot.com/de/blog/jugendsprache/jugendwort-2026/"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2026-07"
     },
     {
@@ -366,26 +1105,185 @@
       "band": "live",
       "example": "die überschrift ist reines ragebait",
       "sources": [
-        "https://www.simon-schnetzer.com/blog/jugendwoerter-2026"
+        "https://www.simon-schnetzer.com/blog/jugendwoerter-2026",
+        "https://www.langenscheidt.com/presse/jugendwort-des-jahres-2026-das-sind-die-top-10-von-langenscheidt",
+        "https://quillbot.com/de/blog/jugendsprache/jugendwort-2026/"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2025-06",
-      "notes": "Zehn Urban-Dictionary-Einträge, alle aus 2025 — eines der wenigen klaren Live-Signale hier."
+      "notes": "Steht 2026 auf der Shortlist. Im englischen Pack bereits als cringe-zone geführt, weil es dort 2025 Oxford-Wort des Jahres wurde — im Deutschen ist es noch eine Stufe früher dran."
+    },
+    {
+      "term": "Rede",
+      "meaning": "Zustimmung mit Nachdruck: genau, sag es lauter.",
+      "pos": "interjection",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "'freitags wird nicht deployed' — rede",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "notes": "Lehnübersetzung des englischen 'preach'. Bislang ohne Presse-Zyklus."
+    },
+    {
+      "term": "Rizz",
+      "meaning": "Fähigkeit zu flirten, Ausstrahlung.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "hat den kunden mit purem rizz vom rewrite überzeugt",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/",
+        "https://studyflix.de/deutsch/jugendsprache-6048"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-10",
+      "notes": "Kandidat beim Jugendwort 2023 und Oxford-Wort des Jahres 2023 — zwei Todesurkunden im selben Jahr."
+    },
+    {
+      "term": "rumoxidieren",
+      "meaning": "Herumhängen, chillen.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "das lange wochenende nur rumoxidiert",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2015-11",
+      "notes": "Platz 3 beim Jugendwort 2015."
     },
     {
       "term": "Schere",
       "meaning": "Entschuldigung oder Eingeständnis eines Fehlers. Aus der Gaming-Szene.",
       "pos": "noun",
-      "youth_status": "live",
-      "adult_read": "unknown",
-      "band": "live",
+      "youth_status": "fading",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
       "example": "schere, ich hab den falschen branch gemerged",
       "sources": [
-        "https://www.simon-schnetzer.com/blog/jugendwoerter-2026"
+        "https://www.simon-schnetzer.com/blog/jugendwoerter-2026",
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)",
+        "https://www.langenscheidt.com/presse/jugendwort-des-jahres-2026-das-sind-die-top-10-von-langenscheidt"
       ],
-      "checked": "2026-08-05",
-      "peaked": "2026-07",
-      "notes": "Stark community-gebunden — außerhalb von Gaming weitgehend unbekannt."
+      "checked": "2026-08-10",
+      "peaked": "2024-10",
+      "notes": "War bereits 2024 auf Platz 3 und steht 2026 erneut auf der Shortlist — zwei Presse-Zyklen für dasselbe Wort. Stark community-gebunden: außerhalb von Gaming weitgehend unbekannt."
+    },
+    {
+      "term": "Selfie",
+      "meaning": "Selbst aufgenommenes Foto von sich.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "selfie vor dem grünen dashboard",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2014-11",
+      "notes": "Österreichisches Jugendwort 2014. Inzwischen kein Jugendwort mehr, sondern schlicht das übliche Wort dafür."
+    },
+    {
+      "term": "sheesh",
+      "meaning": "Ausruf des Erstaunens oder des Genervtseins.",
+      "pos": "interjection",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "sheesh, der build braucht vierzig minuten",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2021-10",
+      "notes": "Platz 3 beim Jugendwort 2021."
+    },
+    {
+      "term": "Side Eye",
+      "meaning": "Abschätzender Seitenblick als Ausdruck von Missbilligung.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "hab dem commit ohne tests einen side eye gegeben",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-10",
+      "notes": "Platz 2 beim Jugendwort 2023."
+    },
+    {
+      "term": "Sigma",
+      "meaning": "Jemand, der bewusst seinen eigenen Weg geht. Fast immer ironisch.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "arbeitet allein am refactoring, absoluter sigma",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2024-06",
+      "notes": "Stammt aus der Manosphere-Terminologie, wird von Jugendlichen aber praktisch nur zum Spott darüber verwendet."
+    },
+    {
+      "term": "Skibidi",
+      "meaning": "Unsinnswort, je nach Kontext gut oder schlecht.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
+      "example": "das deployment war heute richtig skibidi",
+      "sources": [
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-08",
+      "notes": "Aus einer YouTube-Serie. Für Erwachsene der Inbegriff unverständlicher Jugendsprache, bei Jugendlichen längst nur noch Parodie."
+    },
+    {
+      "term": "Slay",
+      "meaning": "Anerkennung, wenn jemand etwas herausragend gemacht hat.",
+      "pos": "interjection",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "changelog gepflegt und tests grün, slay",
+      "sources": [
+        "https://studyflix.de/deutsch/jugendsprache-6048",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/",
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2022-10",
+      "notes": "Zweimal Jugendwort-Kandidat, 2022 und 2023."
+    },
+    {
+      "term": "slop",
+      "meaning": "Lieblos massenhaft erzeugter Online-Inhalt.",
+      "pos": "noun",
+      "youth_status": "fading",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
+      "example": "die halbe doku ist inzwischen slop",
+      "sources": [
+        "https://www.giga.de/tech/jugendwort-2026-die-top-10-stehen-fest-jetzt-fuer-euren-favoriten-abstimmen--01KHV0EYBTCNZEHT9395QPZC49",
+        "https://quillbot.com/de/blog/jugendsprache/jugendwort-2026/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2025-11",
+      "notes": "2026 eingereicht, aber nicht nominiert. Merriam-Webster-Wort des Jahres 2025 — Erwachsene halten es entsprechend für brandneu."
     },
     {
       "term": "smash",
@@ -418,6 +1316,22 @@
       "notes": "Jugendwort des Jahres 2015. Aus Smartphone und Zombie."
     },
     {
+      "term": "sus",
+      "meaning": "Verdächtig.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "der commit um drei uhr nachts ist schon sus",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)",
+        "https://www.berlitz.com/de-de/blog/deutsche-jugendsprache"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2021-10",
+      "notes": "Platz 2 beim Jugendwort 2021. Aus Among Us, dessen Hochphase 2020 war."
+    },
+    {
       "term": "Swag",
       "meaning": "Beneidenswert lässige Ausstrahlung.",
       "pos": "noun",
@@ -426,25 +1340,45 @@
       "band": "fossil",
       "example": "mit swag durch die code review",
       "sources": [
-        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)",
+        "https://studyflix.de/deutsch/jugendsprache-6048"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2011-11",
-      "notes": "Jugendwort des Jahres 2011."
+      "notes": "Jugendwort des Jahres 2011. Wird in Übersichten inzwischen ausdrücklich als Wort geführt, das fast niemand mehr benutzt."
+    },
+    {
+      "term": "sybau",
+      "meaning": "Abfuhr im Sinne von 'jetzt hör aber auf', meist ironisch.",
+      "pos": "interjection",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "sybau, du hast den fix doch selbst gemerged",
+      "sources": [
+        "https://quillbot.com/de/blog/jugendsprache/sybau/",
+        "https://www.giga.de/tech/sybau-was-bedeutet-die-abkuerzung--01K1AFB0HQ0B7JFQC8C5QPR8E1"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2025-08",
+      "notes": "Abkürzung eines englischen Ausrufs, dessen ausgeschriebene Form frauenfeindlich ist. Wird meist harmlos-ironisch verwendet, ist hier aber nur dokumentiert und nicht zur Verwendung vorgesehen.",
+      "avoid": true
     },
     {
       "term": "Süper",
       "meaning": "Super, mit türkischer Färbung. Durch ein virales Video bekannt geworden.",
       "pos": "adj",
       "youth_status": "live",
-      "adult_read": "unknown",
+      "adult_read": "cutting-edge",
       "band": "live",
       "example": "läuft alles süper seit dem rewrite",
       "sources": [
         "https://www.simon-schnetzer.com/blog/jugendwoerter-2026",
-        "https://www.zdfheute.de/panorama/jugendwort-2026-langenscheidt-100.html"
+        "https://www.langenscheidt.com/presse/jugendwort-des-jahres-2026-das-sind-die-top-10-von-langenscheidt",
+        "https://quillbot.com/de/blog/jugendsprache/jugendwort-2026/",
+        "https://www.20min.ch/story/jugendwort-des-jahres-2026-auswahl-top-10-voting-abstimmung-103609824"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2026-07"
     },
     {
@@ -456,12 +1390,28 @@
       "band": "cringe-zone",
       "example": "der begriff talahon war 2024 überall",
       "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2024-08",
+      "notes": "Platz 2 beim Jugendwort 2024. Wird verbreitet als migrantenfeindlich kritisiert und dient häufig als Chiffre für rassistische Zuschreibungen. Urban Dictionary zeigt sechs Einträge, alle aus 2024 und seither nichts — der Begriff ist so schnell verschwunden, wie er kam.",
+      "avoid": true
+    },
+    {
+      "term": "tinderjährig",
+      "meaning": "Alt genug, um Tinder benutzen zu dürfen.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "unser ältestes offenes ticket ist inzwischen tinderjährig",
+      "sources": [
         "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
       ],
-      "checked": "2026-08-05",
-      "peaked": "2024-08",
-      "notes": "Platz 2 beim Jugendwort 2024. Wird verbreitet als migrantenfeindlich kritisiert und dient häufig als Chiffre für rassistische Zuschreibungen.",
-      "avoid": true
+      "checked": "2026-08-10",
+      "peaked": "2017-11",
+      "notes": "Platz 3 beim Jugendwort 2017."
     },
     {
       "term": "Tot",
@@ -472,10 +1422,10 @@
       "band": "live",
       "example": "das meeting war einfach tot",
       "sources": [
-        "https://www.mrjugendarbeit.com/jugendsprache-woerterbuch-slang/",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/",
         "https://studyflix.de/deutsch/jugendsprache-6048"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2026-01"
     },
     {
@@ -487,11 +1437,90 @@
       "band": "live",
       "example": "die neue pipeline ist echt tuff",
       "sources": [
-        "https://www.mrjugendarbeit.com/jugendsprache-woerterbuch-slang/",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/",
         "https://studyflix.de/deutsch/jugendsprache-6048"
       ],
-      "checked": "2026-08-05",
+      "checked": "2026-08-10",
       "peaked": "2026-01"
+    },
+    {
+      "term": "verbuggt",
+      "meaning": "Fehlerhaft, funktioniert nicht richtig.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "der ganze sprint war irgendwie verbuggt",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2018-11",
+      "notes": "Platz 3 beim Jugendwort 2018. Auf Software angewandt ist es kein Slang, sondern Fachsprache — als Jugendwort galt die Übertragung auf Menschen und Situationen."
+    },
+    {
+      "term": "wallah",
+      "meaning": "Ich schwöre. Bekräftigung einer Aussage, aus dem Arabischen.",
+      "pos": "interjection",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "wallah ich hab den branch nicht angefasst",
+      "sources": [
+        "https://www.berlitz.com/de-de/blog/deutsche-jugendsprache",
+        "https://kulturshaker.de/kiezdeutsch/",
+        "https://online-lernen.levrai.de/deutsch-uebungen/jugendsprache/10_wallah_jallah_lan_moruk_uebungen.htm"
+      ],
+      "checked": "2026-08-10",
+      "notes": "Kiezdeutsch, seit Jahrzehnten stabil. Wie moruk kein Trendwort und entsprechend schwer zu datieren."
+    },
+    {
+      "term": "Was ist das für 1 Life",
+      "meaning": "Ungläubiger Kommentar zu einer absurden Situation.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "drei incidents vor dem mittagessen, was ist das für 1 life",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2016-11",
+      "notes": "Österreichisches Jugendwort 2016. Aus derselben Meme-Grammatik wie I bims."
+    },
+    {
+      "term": "wyld",
+      "meaning": "Zu heftig, außer Kontrolle.",
+      "pos": "adj",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "vierzig offene tickets ist schon wyld",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)",
+        "https://thepulse.org/de/jugendsprache-woerterbuch-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2020-10",
+      "notes": "Platz 3 beim Jugendwort 2020. Die Schreibweise mit y ist der eigentliche Marker."
+    },
+    {
+      "term": "Yalla",
+      "meaning": "Los, beeil dich, auf geht's. Aus dem Arabischen.",
+      "pos": "interjection",
+      "youth_status": "live",
+      "adult_read": "dated",
+      "band": "live",
+      "example": "yalla, der release ist in zwanzig minuten",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)",
+        "https://www.berlitz.com/de-de/blog/deutsche-jugendsprache",
+        "https://kulturshaker.de/kiezdeutsch/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2012-11",
+      "notes": "Platz 3 beim Jugendwort 2012 und trotzdem bis heute in Gebrauch — die Auszeichnung tötet nur Trendwörter, keine etablierten Lehnwörter."
     },
     {
       "term": "YOLO",
@@ -507,6 +1536,21 @@
       "checked": "2026-08-05",
       "peaked": "2012-11",
       "notes": "Jugendwort des Jahres 2012."
+    },
+    {
+      "term": "zach",
+      "meaning": "Mühsam, anstrengend.",
+      "pos": "adj",
+      "youth_status": "fading",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "das release-meeting war echt zach",
+      "sources": [
+        "https://de.wikipedia.org/wiki/Jugendwort_des_Jahres_(Deutschland)"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2015-11",
+      "notes": "Österreichisches Jugendwort 2015. Als Dialektwort älter als der Preis und regional weiterhin gebräuchlich, aber nicht mehr als Jugendsprache markiert."
     }
   ]
 }
