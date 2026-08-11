@@ -10,13 +10,17 @@ Rewrite the user's text in youth register, preserving meaning.
 
 ## Data files
 
-```!
-cd "${CLAUDE_SKILL_DIR}/../../data" 2>/dev/null && { echo "PACK_DIR=$(pwd)"; ls -1 pack*.json patterns.json; } || echo "PACK_DIR=NOT_FOUND"
-```
+The vocabulary ships inside this skill, in the `data/` directory beside this file:
 
-Those are real resolved paths, listed above. Read `patterns.json` and the pack matching the input language.
+| File | Contents |
+| :--- | :--- |
+| `data/patterns.json` | Constructions and register rules. Always read this one. |
+| `data/pack.json` | English vocabulary |
+| `data/pack.de.json` | German vocabulary |
 
-**If `PACK_DIR=NOT_FOUND`, or a Read fails, stop and tell the user the pack could not be loaded.** Do not produce a rewrite from memory. Sourced, dated, banded vocabulary is the entire point of this skill — improvised slang is exactly the failure mode it exists to prevent, and it is indistinguishable from working output to the person reading it.
+Read `data/patterns.json` and the pack matching the input language, resolving both against this skill's own directory.
+
+**If a Read fails, stop and tell the user the pack could not be loaded.** Do not produce a rewrite from memory. Sourced, dated, banded vocabulary is the entire point of this skill — improvised slang is exactly the failure mode it exists to prevent, and it is indistinguishable from working output to the person reading it.
 
 ## Locale
 

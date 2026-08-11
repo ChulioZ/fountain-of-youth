@@ -8,6 +8,8 @@ Two kinds of data file drive every skill in this plugin.
 
 The split is deliberate: words go stale in months, sentence shapes last years.
 
+These three files are the canonical copies. Every skill that reads them also carries its own copy at `skills/<name>/data/`, written by `scripts/sync_packs.py` and checked by CI — see [CONTRIBUTING.md](../CONTRIBUTING.md#why-there-are-two-copies-of-every-pack) for why. Edit the files here; never edit a mirror by hand.
+
 ## Adding a locale
 
 Create `data/pack.<locale>.json` with `meta.locale` matching the filename suffix. The validator discovers `data/pack*.json` automatically and enforces that the two agree, so no wiring is needed. `pack.json` is the English pack for historical reasons — there is no `pack.en.json`.
@@ -23,7 +25,7 @@ Create `data/pack.<locale>.json` with `meta.locale` matching the filename suffix
   "meta": {
     "checked": "2026-08-05",   // ISO date of the last full rebuild
     "locale": "en",            // must match the filename suffix
-    "term_count": 67
+    "term_count": 108
   },
   "terms": [ /* term objects */ ]
 }

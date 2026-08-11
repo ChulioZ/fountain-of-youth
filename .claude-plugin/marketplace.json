@@ -9,7 +9,7 @@
       "name": "fountain-of-youth",
       "source": "./",
       "description": "Youth-slang skills for Claude Code: rewrite text into teen-speak, decode slang you don't understand, and calibrate exactly how cringe you want to sound.",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "author": {
         "name": "ChulioZ"
       },

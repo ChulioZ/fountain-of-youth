@@ -10,26 +10,23 @@ Explain a slang term plainly, and say honestly whether using it would embarrass 
 
 ## Lookup order
 
-```!
-cd "${CLAUDE_SKILL_DIR}/../../data" 2>/dev/null && echo "PACK_DIR=$(pwd)" || echo "PACK_DIR=NOT_FOUND"
-cd "${CLAUDE_SKILL_DIR}/../../skills/slang-pack/scripts" 2>/dev/null && echo "PROBE=$(pwd)/probe.py" || echo "PROBE=NOT_FOUND"
-```
+**1. The pack.** The vocabulary ships inside this skill, in the `data/` directory beside this file. Read `data/pack.json` (English) or `data/pack.de.json` (German), resolving the path against this skill's own directory — check both if you can't tell which the term belongs to, since several appear in both. If the term is there, you have a definition, both status axes, sourcing and a date. Answer from that, in the language the user asked in.
 
-**1. The pack.** Those are real resolved paths. Read `pack.json` (English) or `pack.de.json` (German) from `PACK_DIR` — check both if you can't tell which the term belongs to, since several appear in both. If the term is there, you have a definition, both status axes, sourcing and a date. Answer from that, in the language the user asked in.
-
-If `PACK_DIR=NOT_FOUND`, skip straight to step 2 and say the local pack was unavailable.
+If the Read fails, skip straight to step 2 and say the local pack was unavailable.
 
 **2. Live, on a miss.** The pack is curated and therefore small, while people ask about exactly the long-tail terms it won't have. A miss is normal, not a failure. Probe it:
 
-Run the probe at the `PROBE` path resolved above:
+The probe ships in this skill too, at `scripts/probe.py`:
 
 ```bash
-python3 <PROBE> --defs "<term>"
+python3 scripts/probe.py --defs "<term>"
 ```
+
+It needs network access and a `python3`. If either is missing, or the script isn't there, skip it and rely on web search alone — say which sources you actually used.
 
 For a German term the probe is much weaker — Urban Dictionary is English-only and `de.wiktionary` doesn't implement the definition endpoint at all (it answers 501, which the script reports as `n/a` rather than a misleading "not found"). Lean on dated search results and the Jugendwort shortlists instead.
 
-Then run one web search to confirm current usage. Read [`../slang-pack/reference.md`](../slang-pack/reference.md) if you need the interpretation rules — the short version:
+Then run one web search to confirm current usage. The full interpretation rules live in the `slang-pack` skill's `reference.md`, which is only present in a repository checkout — don't go hunting for it. The short version is all you need here:
 
 - Urban Dictionary fuzzy-matches; the script already filters to exact hits.
 - If the probe says `DIFFUSE`, the dates mean nothing. Trust the search instead.
