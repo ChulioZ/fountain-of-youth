@@ -15,3 +15,6 @@ jobs:
           python-version: "3.12"
       - name: Validate pack.json and patterns.json
         run: python3 scripts/validate_pack.py
+
+      - name: Check skill data mirrors are in sync
+        run: python3 scripts/sync_packs.py --check

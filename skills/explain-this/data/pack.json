@@ -1,0 +1,1714 @@
+{
+  "meta": {
+    "checked": "2026-08-10",
+    "locale": "en",
+    "term_count": 108
+  },
+  "terms": [
+    {
+      "term": "6-7",
+      "meaning": "A meme phrase with no fixed meaning, shouted in response to nothing in particular.",
+      "pos": "interjection",
+      "youth_status": "fading",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
+      "example": "asked how long the build takes and someone just yelled 6-7",
+      "sources": [
+        "https://www.vice.com/en/article/gen-z-hates-these-popular-words-for-being-insanely-cringe/",
+        "https://www.pearson.com/international-schools/international-schools-blog/2026/02/gen-alpha-slang-international-school-teachers-should-know.html",
+        "https://gabb.com/blog/teen-slang/",
+        "https://www.edweek.org/leadership/the-most-popular-kid-slang-in-classrooms-from-the-annoying-to-the-concerning/2026/07",
+        "https://www.today.com/parents/family/six-seven-trend-teachers-2026-2027-school-year-rcna249294",
+        "https://www.dictionary.com/articles/word-of-the-year-2025"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2025-10",
+      "notes": "The single best example of the gap this pack tracks, and it splits by age rather than by year. A March 2026 Preply survey found 40% of Gen Z name it their most cringeworthy term — the highest of any word — while an EdWeek survey of 770+ teachers running April to June 2026 found it still accounted for over 40% of the slang teachers report hearing, and 'still hasn't run out of steam'. Gen Alpha is still saying it; Gen Z has publicly disowned it; adults are still learning it. Moved dead to fading on the classroom evidence."
+    },
+    {
+      "term": "ate",
+      "meaning": "Did something exceptionally well. Often followed by left no crumbs.",
+      "pos": "verb",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "that migration script ate honestly",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=ate"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2022-06"
+    },
+    {
+      "term": "aura",
+      "meaning": "The impression someone gives off. Usually counted in points, and usually lost.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "lost about a thousand aura points explaining the bug to the whole standup",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=aura",
+        "https://sumsumsum.com/list/gen-z-slang-2026",
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1",
+        "https://www.edweek.org/leadership/the-most-popular-kid-slang-in-classrooms-from-the-annoying-to-the-concerning/2026/07"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2025-06",
+      "notes": "Almost always used in the negative: losing aura, -1000 aura. Urban Dictionary is useless here — its top entries are about mystical auras."
+    },
+    {
+      "term": "aura farming",
+      "meaning": "Doing something purely because it looks impressive.",
+      "pos": "verb",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "he refactored it live on the call, pure aura farming",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=aura%20farming",
+        "https://en.wikipedia.org/wiki/Aura_farming",
+        "https://www.dictionary.com/articles/word-of-the-year-2025"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2025-06",
+      "notes": "Was the strongest live signal in this pack a year ago. It now has a Wikipedia article, a place on Dictionary.com's 2025 word-of-the-year shortlist and a slot in UK parent guides, and the act of aura farming is itself now described as cringe when it is visible. Urban Dictionary still shows entries through July 2026, so this is a close call — but mainstreaming that complete is rarely survivable."
+    },
+    {
+      "term": "bae",
+      "meaning": "A romantic partner. Supposedly before anyone else.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "bae wants to know why i am still at the laptop",
+      "sources": [
+        "https://www.vice.com/en/article/gen-z-hates-these-popular-words-for-being-insanely-cringe/",
+        "https://www.urbandictionary.com/define.php?term=bae"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2014-06",
+      "notes": "Eighth on the March 2026 Preply cringe list. Peaked 2014-2016."
+    },
+    {
+      "term": "based",
+      "meaning": "Admirably willing to say what you actually think.",
+      "pos": "adj",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "based of you to delete that entire module",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=based",
+        "https://sumsumsum.com/list/gen-z-slang-2026"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2021-06"
+    },
+    {
+      "term": "beige flag",
+      "meaning": "A harmless but slightly odd quirk in a partner. Neither a warning nor a selling point.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "his beige flag is naming every git branch after a fish",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=beige%20flag",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-07",
+      "notes": "All five Urban Dictionary entries fall in 2022-2023 and stop. Part of the red/green/beige flag family that burned through TikTok in one year."
+    },
+    {
+      "term": "bet",
+      "meaning": "Agreement. Roughly okay, or you're on.",
+      "pos": "interjection",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "bet, i'll rebase it after lunch",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=bet",
+        "https://slangify.me/blog/gen-z-slang-2026-15-terms-you-need-to-know-before-it-s-too-late"
+      ],
+      "checked": "2026-08-05",
+      "notes": "Reported as having lost its punch through overuse. Too generic to carry weight now."
+    },
+    {
+      "term": "big yikes",
+      "meaning": "An expression of secondhand embarrassment, stronger than plain yikes.",
+      "pos": "interjection",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "opened my 2019 commit messages, big yikes",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=big%20yikes",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2020-06",
+      "notes": "Urban Dictionary entries run 2017-2021 and stop."
+    },
+    {
+      "term": "brain rot",
+      "meaning": "The mental effect of consuming too much low-quality internet content.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
+      "example": "three hours of shorts and my brain rot is measurable",
+      "sources": [
+        "https://sumsumsum.com/list/gen-z-slang-2026",
+        "https://gabb.com/blog/teen-slang/",
+        "https://www.edweek.org/leadership/the-most-popular-kid-slang-in-classrooms-from-the-annoying-to-the-concerning/2026/07"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2024-11",
+      "notes": "Oxford word of the year 2024. By July 2026 EdWeek was using 'brainrot terms' as a neutral category label for a class of classroom vocabulary — full lexicalisation, which is the end state rather than a sign of life."
+    },
+    {
+      "term": "brat",
+      "meaning": "Confident, messy and unbothered, treated as an aesthetic.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "declared a brat summer and then spent all of it fixing the build",
+      "sources": [
+        "https://www.nylon.com/entertainment/charli-xcx-brat-era-over-2026",
+        "https://ca.billboard.com/music/pop/charli-xcx-brat-dictionary-2024-word-of-year-1235817483"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2024-07",
+      "notes": "Collins word of the year 2024. Charli XCX archived the brat accounts in February 2026, which is about as formal an end-of-life notice as a meme gets. Marketing decks have not noticed."
+    },
+    {
+      "term": "breadcrumbing",
+      "meaning": "Giving someone just enough attention to keep them interested without committing.",
+      "pos": "verb",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "the vendor has been breadcrumbing us about that API for a year",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=breadcrumbing",
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1"
+      ],
+      "checked": "2026-08-05"
+    },
+    {
+      "term": "bussin",
+      "meaning": "Extremely good, originally of food.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "the free conference lunch was not bussin",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=bussin"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2020-06",
+      "notes": "Peaked 2019-2021 and became a punchline about adults using slang."
+    },
+    {
+      "term": "cap",
+      "meaning": "A lie. No cap means honestly.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "said it was a five minute fix and that was cap",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=cap",
+        "https://gabb.com/blog/teen-slang/",
+        "https://www.bark.us/blog/teen-text-speak-codes-every-parent-should-know/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2020-06"
+    },
+    {
+      "term": "caught in 4k",
+      "meaning": "Caught doing something with clear proof, usually a screenshot or a recording.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "caught in 4k pushing straight to main",
+      "sources": [
+        "https://knowyourmeme.com/memes/caught-in-4k",
+        "https://www.merriam-webster.com/slang/caught-in-4k",
+        "https://www.urbandictionary.com/define.php?term=caught%20in%204k"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2021-09",
+      "notes": "All ten Urban Dictionary entries fall in 2020-2022, concentration 1.00, and nothing since. A dictionary slang entry now explains it to adults."
+    },
+    {
+      "term": "chat",
+      "meaning": "A way of addressing whoever happens to be listening, as if narrating your own livestream.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "chat, is it normal for a test suite to take forty minutes",
+      "sources": [
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1",
+        "https://www.urbandictionary.com/define.php?term=chat"
+      ],
+      "checked": "2026-08-10",
+      "notes": "From Twitch, where a streamer addresses the audience as chat. Now used to address a room, a group chat, or nobody at all. Urban Dictionary dating is useless here: the ordinary sense dominates."
+    },
+    {
+      "term": "cheugy",
+      "meaning": "Out of date or trying too hard, in a specifically millennial way.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "my slide template is unbelievably cheugy",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=cheugy",
+        "https://emarketer.com/content/delulu-marketer-guide-using-gen-z-slang-without-being-cringe"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2021-11",
+      "notes": "The textbook case of fast burnout: viral in 2021, outdated within two years. Nine of ten Urban Dictionary entries are from 2021 and nothing since."
+    },
+    {
+      "term": "chopped",
+      "meaning": "Unattractive, or badly done.",
+      "pos": "adj",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "the css on this page is genuinely chopped",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=chopped",
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1"
+      ],
+      "checked": "2026-08-05",
+      "notes": "Base word behind chuzz and choppelganger."
+    },
+    {
+      "term": "choppelganger",
+      "meaning": "An unflattering lookalike of someone. From chopped plus doppelganger.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "my passport photo is a choppelganger situation",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=choppelganger",
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2026-02",
+      "notes": "Coined late 2025. All Urban Dictionary entries date from 2025-2026, so the dating is trustworthy."
+    },
+    {
+      "term": "chuzz",
+      "meaning": "A dismissive term for unattractive people, from chopped plus huzz.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "the group chat has descended into pure chuzz discourse",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=chuzz",
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2026-02",
+      "notes": "Derogatory in origin and usually aimed at women. Handle carefully.",
+      "avoid": true
+    },
+    {
+      "term": "clanker",
+      "meaning": "An insult for a robot or an AI system.",
+      "pos": "noun",
+      "youth_status": "fading",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
+      "example": "asked the clanker to write the migration and it invented a table",
+      "sources": [
+        "https://www.merriam-webster.com/slang/clanker",
+        "https://www.axios.com/2025/08/06/ai-chatgpt-star-wars-clankers",
+        "https://www.dictionary.com/culture/slang/clanker"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2025-08",
+      "notes": "Borrowed from Star Wars, exploded in mid-2025 alongside AI backlash, and had dictionary explainers within months. Some object that it is deliberately shaped like a real slur; it is aimed at machines, but the objection is worth knowing before using it."
+    },
+    {
+      "term": "clock it",
+      "meaning": "To notice the thing someone was trying to hide, and say so.",
+      "pos": "verb",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "clocked it immediately, you did not run the tests",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=clock%20it",
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2024-06",
+      "notes": "From drag and ballroom culture long before it reached teenagers. Urban Dictionary entries cluster in 2024-2025 with activity into late 2025, which is unusually clean dating for a two-word phrase."
+    },
+    {
+      "term": "cooked",
+      "meaning": "Doomed, finished, beyond saving. Applies to people and things equally.",
+      "pos": "adj",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "if this migration fails again we are cooked",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=cooked"
+      ],
+      "checked": "2026-08-05",
+      "notes": "Urban Dictionary dating is unusable here — the food senses dominate."
+    },
+    {
+      "term": "cottagecore",
+      "meaning": "An aesthetic romanticising rural and pastoral life.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "my desk setup has gone full cottagecore",
+      "sources": [
+        "https://sumsumsum.com/list/gen-z-slang-2026"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2020-06",
+      "notes": "A 2020 lockdown aesthetic that listicles still print as current."
+    },
+    {
+      "term": "crash out",
+      "meaning": "To lose emotional control dramatically and publicly.",
+      "pos": "verb",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "about to crash out over this merge conflict",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=crashout",
+        "https://sumsumsum.com/list/gen-z-slang-2026",
+        "https://www.ef.com/wwen/blog/language/english-slang-2026/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2024-06",
+      "notes": "Also written crashout as a noun. The noun form has a clean 2024 spike on Urban Dictionary."
+    },
+    {
+      "term": "cringe",
+      "meaning": "Embarrassing to witness.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "my old commit messages are genuinely cringe",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=cringe",
+        "https://www.aol.com/cringe-era-other-gen-z-134356515.html"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2018-06",
+      "notes": "Fully mainstream. A university put it on a banned-words list in 2025, which is about as dead as a slang term can get."
+    },
+    {
+      "term": "delulu",
+      "meaning": "Delusional, usually about something you want to be true.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "being delulu about finishing this before friday",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=delulu",
+        "https://emarketer.com/content/delulu-marketer-guide-using-gen-z-slang-without-being-cringe",
+        "https://sumsumsum.com/list/gen-z-slang-2026"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2023-07",
+      "notes": "Marketing blogs now publish guides on using it without sounding cringe. That is the tell."
+    },
+    {
+      "term": "demure",
+      "meaning": "Modest and restrained. Used with heavy irony and almost never sincerely.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "very demure, very mindful, i rebased before opening the pull request",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=demure",
+        "https://getitwrite.ca/2026/01/14/words-of-year-2025/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2024-08",
+      "notes": "From an August 2024 TikTok by Jools LeBron. Seven of ten Urban Dictionary entries date from 2024 and nothing since. On Lake Superior State University's 2026 banish list, alongside 6-7 and my bad."
+    },
+    {
+      "term": "drip",
+      "meaning": "Stylish clothing, or style in general.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "the conference lanyard is ruining my drip",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=drip",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2019-06",
+      "notes": "Long since absorbed into advertising copy, which is where slang goes to die."
+    },
+    {
+      "term": "era",
+      "meaning": "A phase you are currently in.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "in my writing-documentation era apparently",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=era",
+        "https://www.aol.com/cringe-era-other-gen-z-134356515.html"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2022-09",
+      "notes": "Banned-words list in 2025 alongside cringe."
+    },
+    {
+      "term": "extra",
+      "meaning": "Excessive, doing too much.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "sixteen linter rules is extra and you know it",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=extra"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2017-06"
+    },
+    {
+      "term": "face card",
+      "meaning": "An attractive face, framed as a credit card that never gets declined.",
+      "pos": "noun",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "camera on for standup and the face card is not valid today",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=face%20card",
+        "https://later.com/social-media-glossary/face-card/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2022-06",
+      "notes": "Usually appears as face card never declines. Urban Dictionary dating is diffuse because playing-card senses dominate."
+    },
+    {
+      "term": "fanum tax",
+      "meaning": "Taking a share of somebody else's food, framed as a levy.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "fanum tax on the team biscuits, sorry",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=fanum%20tax",
+        "https://gabb.com/blog/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-09",
+      "notes": "All ten Urban Dictionary entries are from 2023 — a textbook single-year coinage. Named after a streamer. Survives only in parent guides and gen alpha listicles."
+    },
+    {
+      "term": "finna",
+      "meaning": "Going to, about to.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "finna close about forty tabs",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=finna",
+        "https://slangify.me/blog/gen-z-slang-2026-15-terms-you-need-to-know-before-it-s-too-late"
+      ],
+      "checked": "2026-08-05",
+      "notes": "Reported as being displaced by shorter phrasings."
+    },
+    {
+      "term": "fire",
+      "meaning": "Excellent.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "that talk was genuinely fire",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=fire"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2017-06"
+    },
+    {
+      "term": "flex",
+      "meaning": "To show off.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "not to flex but the build is down to nine seconds",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=flex"
+      ],
+      "checked": "2026-08-05"
+    },
+    {
+      "term": "ghosting",
+      "meaning": "Disappearing from a conversation with no explanation.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "recruiter has been ghosting me for three weeks",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=ghosting",
+        "https://slangify.me/blog/gen-z-slang-2026-15-terms-you-need-to-know-before-it-s-too-late"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2017-06",
+      "notes": "Now ordinary English. Newer, more specific terms have replaced it."
+    },
+    {
+      "term": "girl dinner",
+      "meaning": "A meal assembled from whatever was already in the fridge.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "girl dinner while waiting for the pipeline to go green",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=girl%20dinner",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-07",
+      "notes": "All ten Urban Dictionary entries fall inside 2023. Concentration 1.00."
+    },
+    {
+      "term": "girl math",
+      "meaning": "Reasoning invented to justify a purchase you had already decided on.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "the monitor was on sale so girl math says it was free",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=girl%20math",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-09",
+      "notes": "Same 2023 cohort as girl dinner, and died with it."
+    },
+    {
+      "term": "glazing",
+      "meaning": "Praising someone so excessively it becomes embarrassing.",
+      "pos": "verb",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "the release notes are glazing this feature way too hard",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=glazing",
+        "https://sumsumsum.com/list/gen-z-slang-2026",
+        "https://gabb.com/blog/teen-slang/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2023-09"
+    },
+    {
+      "term": "goat",
+      "meaning": "Greatest of all time.",
+      "pos": "noun",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "whoever wrote this error message is the goat",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=goat",
+        "https://gabb.com/blog/teen-slang/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2016-06"
+    },
+    {
+      "term": "goes hard",
+      "meaning": "Is unexpectedly excellent.",
+      "pos": "phrase",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "the error message on this library goes hard",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=goes%20hard"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2022-06"
+    },
+    {
+      "term": "gurt",
+      "meaning": "A greeting with no meaning. The correct answer to gurt is yo.",
+      "pos": "interjection",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "gurt. anyway the staging box is down again",
+      "sources": [
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1",
+        "https://www.classpop.com/magazine/gen-alpha-slang"
+      ],
+      "checked": "2026-08-10",
+      "notes": "Playground-level Gen Alpha vocabulary, strongest in the UK. Urban Dictionary dating is unusable — the older West Country sense of gurt (meaning large) dominates every result."
+    },
+    {
+      "term": "highkey",
+      "meaning": "Openly, obviously. The counterpart to lowkey.",
+      "pos": "adv",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "highkey the old dashboard was better",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=highkey"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2018-06"
+    },
+    {
+      "term": "hits different",
+      "meaning": "Affects you more than it reasonably should.",
+      "pos": "phrase",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "a green build on a friday afternoon hits different",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=hits%20different",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2020-06",
+      "notes": "Peaked 2019-2021. Still readable, but it is now brand-account vocabulary."
+    },
+    {
+      "term": "huzz",
+      "meaning": "A group of women. A deliberately silly respelling.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "the group chat will not stop with the huzz jokes",
+      "sources": [
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1",
+        "https://www.urbandictionary.com/define.php?term=huzz"
+      ],
+      "checked": "2026-08-10",
+      "notes": "A euphemistic respelling of a demeaning word for women, and the base of chuzz. Documented because it is common in schools; it should not be used.",
+      "avoid": true
+    },
+    {
+      "term": "it's giving",
+      "meaning": "It resembles or evokes. Followed by a noun.",
+      "pos": "phrase",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "this codebase is giving abandoned warehouse",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=it's%20giving",
+        "https://slangify.me/blog/gen-z-slang-2026-15-terms-you-need-to-know-before-it-s-too-late",
+        "https://social.colostate.edu/best-practices/new-year-new-slang-words-social-media-managers-should-know-in-2026/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2023-12",
+      "notes": "Reported as losing its sparkle through pervasiveness."
+    },
+    {
+      "term": "left on read",
+      "meaning": "Your message was seen and not answered.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "left on read by the entire platform team",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=left%20on%20read",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2017-06",
+      "notes": "Urban Dictionary entries run 2016-2020 and stop dead. The behaviour outlived the phrase."
+    },
+    {
+      "term": "let him cook",
+      "meaning": "Leave them alone, they know what they are doing.",
+      "pos": "phrase",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "he has rewritten the parser twice today, let him cook",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=let%20him%20cook"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2023-06",
+      "notes": "Clean 2022-2023 cluster on Urban Dictionary and nothing since."
+    },
+    {
+      "term": "lit",
+      "meaning": "Exciting or excellent.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "the launch party was lit, apparently",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=lit"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2016-06"
+    },
+    {
+      "term": "lock in",
+      "meaning": "To concentrate completely on one thing and shut everything else out.",
+      "pos": "verb",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "need to lock in for an hour and finish the migration",
+      "sources": [
+        "https://fortune.com/2025/09/11/what-is-the-great-lock-in-gen-z-millennial-hustle-culture-burnout/",
+        "https://calnewport.com/the-great-lock-in-of-2025/",
+        "https://www.familyeducation.com/gen-z-slang/lock-in-meaning"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2025-09",
+      "notes": "Out of competitive gaming. The Great Lock In became a mainstream business-press story in September 2025, which normally starts the clock — but usage has stayed genuinely high through 2026. One of the few terms surviving its own Fortune article."
+    },
+    {
+      "term": "looksmaxxing",
+      "meaning": "Systematically trying to improve your own appearance.",
+      "pos": "verb",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "he calls the new haircut looksmaxxing, it is a haircut",
+      "sources": [
+        "https://www.nbcnews.com/pop-culture/viral/mog-maxxing-clavicular-take-over-the-internet-rcna258999",
+        "https://www.qustodio.com/en/blog/what-is-looksmaxxing/",
+        "https://www.urbandictionary.com/define.php?term=looksmaxxing"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2024-06",
+      "notes": "Comes out of incel and blackpill forums and carries their framing of people as ranked by attractiveness. An EdWeek survey of teachers in mid-2026 grouped it with the classroom language they find most concerning. Documented, not for use.",
+      "avoid": true
+    },
+    {
+      "term": "lowkenuinely",
+      "meaning": "Sincerely, but said casually enough that it does not sound like a big deal.",
+      "pos": "adv",
+      "youth_status": "fading",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
+      "example": "lowkenuinely enjoying this deploy script",
+      "sources": [
+        "https://www.merriam-webster.com/slang/lowkenuinely",
+        "https://www.dictionary.com/culture/slang/lowkenuinely",
+        "https://www.todaysparent.com/kids/lowkenuinely/",
+        "https://knowyourmeme.com/memes/lowkenuinely"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2025-12",
+      "notes": "A blend of lowkey and genuinely, coined on TikTok in late 2025. Ten Urban Dictionary entries, every one between November 2025 and January 2026, then silence — while across 2026 it picked up Merriam-Webster and Dictionary.com slang entries plus a parenting explainer. Coinage to dictionary in nine months is the whole lifecycle."
+    },
+    {
+      "term": "lowkey",
+      "meaning": "Slightly, secretly, or somewhat. A hedge.",
+      "pos": "adv",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "lowkey forgot this service existed",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=lowkey"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2017-06",
+      "notes": "Peaked 2016-2018. Now mostly used by people over 30."
+    },
+    {
+      "term": "main character energy",
+      "meaning": "Behaving as though you are the protagonist and everyone else is background.",
+      "pos": "phrase",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "walked into the retro with full main character energy",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=main%20character%20energy",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2021-06",
+      "notes": "A 2020-2021 phrase that adults adopted wholesale for LinkedIn posts."
+    },
+    {
+      "term": "mewing",
+      "meaning": "Pressing the tongue to the roof of the mouth to sharpen the jawline. Also a joke gesture for staying silent.",
+      "pos": "verb",
+      "youth_status": "fading",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
+      "example": "asked who broke the build and everyone started mewing",
+      "sources": [
+        "https://openthemagazine.com/world/youll-need-a-dictionary-for-these-7-gen-z-terms-that-have-taken-over-the-internet",
+        "https://gabb.com/blog/teen-slang/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2024-06"
+    },
+    {
+      "term": "mid",
+      "meaning": "Mediocre. Deflating rather than insulting.",
+      "pos": "adj",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "the new dashboard is honestly mid",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=mid",
+        "https://gabb.com/blog/teen-slang/",
+        "https://sumsumsum.com/list/gen-z-slang-2026"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2020-06"
+    },
+    {
+      "term": "mogging",
+      "meaning": "Visibly outshining someone else, usually in looks.",
+      "pos": "verb",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "he wore an ironed shirt to standup and mogged the entire team",
+      "sources": [
+        "https://www.nbcnews.com/pop-culture/viral/mog-maxxing-clavicular-take-over-the-internet-rcna258999",
+        "https://www.huffingtonpost.co.uk/entry/frame-mogging-jestermaxxing-meaning-explained_uk_6a0b177ae4b09f9ab5795857",
+        "https://www.urbandictionary.com/define.php?term=mogging"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2024-06",
+      "notes": "From the manosphere acronym AMOG, alpha male of the group, and tied to incel status hierarchies. Variants such as frame mogging and jestermaxxing spread through 2026. Documented, not for use.",
+      "avoid": true
+    },
+    {
+      "term": "my bad",
+      "meaning": "My mistake.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "my bad, i force pushed over your branch",
+      "sources": [
+        "https://www.vice.com/en/article/gen-z-hates-these-popular-words-for-being-insanely-cringe/",
+        "https://www.urbandictionary.com/define.php?term=my%20bad",
+        "https://getitwrite.ca/2026/01/14/words-of-year-2025/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2005-06",
+      "notes": "Ninth on the March 2026 Preply cringe list, and the oldest thing on it. Also on Lake Superior State University's 2026 list of words to be banished."
+    },
+    {
+      "term": "no cap",
+      "meaning": "No lie, seriously.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "no cap this is the third time the migration failed",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=no%20cap",
+        "https://gabb.com/blog/teen-slang/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2018-06",
+      "notes": "Urban Dictionary entries cluster hard in 2017-2020 and stop. Described as feeling forced and dated."
+    },
+    {
+      "term": "nom nom nom",
+      "meaning": "The sound of eating enthusiastically.",
+      "pos": "interjection",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "brought the leftover conference pizza home, nom nom nom",
+      "sources": [
+        "https://www.vice.com/en/article/gen-z-hates-these-popular-words-for-being-insanely-cringe/",
+        "https://www.urbandictionary.com/define.php?term=nom%20nom%20nom"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2008-06",
+      "notes": "Seventh on the March 2026 Preply cringe list. Peaked around 2008."
+    },
+    {
+      "term": "npc",
+      "meaning": "Someone behaving without apparent inner life, from non-player character.",
+      "pos": "noun",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "gave a completely npc answer in the retro",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=npc"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2022-06"
+    },
+    {
+      "term": "ohio",
+      "meaning": "Weird, bad, or cursed.",
+      "pos": "adj",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "this ohio css is doing something i cannot explain",
+      "sources": [
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1",
+        "https://www.aol.com/skibidi-gyatt-ohio-learn-meaning-085527931.html",
+        "https://gabb.com/blog/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-09",
+      "notes": "Nothing to do with the state. Peaked as part of Ohio skibidi rizz in 2023-2024 and is now mostly quoted by adults doing an impression of a child."
+    },
+    {
+      "term": "ok boomer",
+      "meaning": "A dismissal of an out-of-touch older person.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "told me to print the spreadsheet, ok boomer",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=ok%20boomer"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2019-11",
+      "notes": "Every Urban Dictionary entry falls in 2019-2020. A complete lifecycle in about six months."
+    },
+    {
+      "term": "on fleek",
+      "meaning": "Perfectly done, precisely right.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "my commit history is on fleek this week",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=on%20fleek",
+        "https://slangify.me/blog/gen-z-slang-2026-15-terms-you-need-to-know-before-it-s-too-late"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2015-06",
+      "notes": "Explicitly named as a thing not to say in 2026. Peaked 2014-2016 and stopped dead."
+    },
+    {
+      "term": "opp",
+      "meaning": "An opponent or enemy, used loosely and usually jokingly.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "the linter is my personal opp",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=opp"
+      ],
+      "checked": "2026-08-05"
+    },
+    {
+      "term": "parasocial",
+      "meaning": "Describing a one-sided attachment to someone who does not know you exist.",
+      "pos": "adj",
+      "youth_status": "fading",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
+      "example": "my parasocial relationship with the maintainer of that one library",
+      "sources": [
+        "https://www.thecue.media/word-of-the-year-2025-round-up-from-slop-to-rage-bait/",
+        "https://www.urbandictionary.com/define.php?term=parasocial"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2021-06",
+      "notes": "Cambridge Dictionary word of the year 2025 — a 1950s academic term that went fully mainstream seventy years later. Word-of-the-year status is the clearest adult_read signal there is, and reliably the end of youth currency."
+    },
+    {
+      "term": "periodt",
+      "meaning": "End of discussion.",
+      "pos": "interjection",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "the tests run before the merge, periodt",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=periodt",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2019-06",
+      "notes": "Eight of ten Urban Dictionary entries are from 2019, concentration 1.00, and nothing since."
+    },
+    {
+      "term": "pick-me girl",
+      "meaning": "Someone who performs being unlike other women in order to be chosen.",
+      "pos": "noun",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "saying you never need code review is pick-me girl behaviour",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=pick%20me%20girl",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2021-06",
+      "notes": "Urban Dictionary entries fall entirely in 2020-2021. The shortened pick-me survives as an adjective."
+    },
+    {
+      "term": "poggers",
+      "meaning": "An expression of excitement, from a Twitch emote.",
+      "pos": "interjection",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "poggers, the flaky test finally passed",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=poggers",
+        "https://www.weareteachers.com/teen-slang/",
+        "https://instreamly.com/posts/twitch-slang-you-need-to-know-in-2022/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2020-06",
+      "notes": "Urban Dictionary entries run 2018-2021 and stop. Now purely a streaming-culture relic, which is why most adults have never met it."
+    },
+    {
+      "term": "pookie",
+      "meaning": "An affectionate nickname for a partner or friend.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "pookie please review my pull request",
+      "sources": [
+        "https://www.vice.com/en/article/gen-z-hates-these-popular-words-for-being-insanely-cringe/",
+        "https://gabb.com/blog/teen-slang/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2023-07",
+      "notes": "Ranked fourth on the March 2026 Preply cringe list."
+    },
+    {
+      "term": "pop off",
+      "meaning": "To do something impressively well.",
+      "pos": "verb",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "pop off i guess, that refactor was clean",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=pop%20off",
+        "https://sumsumsum.com/list/gen-z-slang-2026"
+      ],
+      "checked": "2026-08-05"
+    },
+    {
+      "term": "rage bait",
+      "meaning": "Content made deliberately to make you angry so that you engage with it.",
+      "pos": "noun",
+      "youth_status": "fading",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
+      "example": "that architecture blog post is pure rage bait",
+      "sources": [
+        "https://corp.oup.com/word-of-the-year/",
+        "https://globalnews.ca/news/11551688/rage-bait-oxford-university-2025-word-of-the-year",
+        "https://www.urbandictionary.com/define.php?term=rage%20bait"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2025-06",
+      "notes": "Oxford word of the year 2025, with reported usage tripling in twelve months. That curve measures adults discovering a word, not young people using one."
+    },
+    {
+      "term": "ratio",
+      "meaning": "To get more engagement than the thing you replied to, thereby winning.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "got ratioed in my own pull request",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=ratio"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2021-06",
+      "notes": "Every Urban Dictionary entry falls in 2020-2022."
+    },
+    {
+      "term": "rent free",
+      "meaning": "Occupying your thoughts constantly and against your will.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "that one code review comment lives rent free in my head",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=rent%20free",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2020-06",
+      "notes": "Nine of ten Urban Dictionary entries fall in 2018-2022."
+    },
+    {
+      "term": "rizz",
+      "meaning": "Charm, especially romantic charm. From charisma.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "negative rizz in every single standup",
+      "sources": [
+        "https://www.vice.com/en/article/gen-z-hates-these-popular-words-for-being-insanely-cringe/",
+        "https://www.urbandictionary.com/define.php?term=rizz",
+        "https://gabb.com/blog/teen-slang/",
+        "https://www.pearson.com/international-schools/international-schools-blog/2026/02/gen-alpha-slang-international-school-teachers-should-know.html"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2023-06",
+      "notes": "Sixth on the March 2026 Preply cringe list. In essentially every parent guide published since, which settles it."
+    },
+    {
+      "term": "roman empire",
+      "meaning": "The thing you think about far more often than anyone would guess.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "the deleted staging database is my roman empire",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=roman%20empire",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-09",
+      "notes": "A single autumn-2023 trend. Adults still open presentations with it."
+    },
+    {
+      "term": "salty",
+      "meaning": "Bitter or irritated, usually about losing.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "still salty about that code review",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=salty"
+      ],
+      "checked": "2026-08-05"
+    },
+    {
+      "term": "savage",
+      "meaning": "Brutally direct.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "that review comment was savage",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=savage"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2016-06"
+    },
+    {
+      "term": "say less",
+      "meaning": "Understood, you can stop explaining.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "say less, i will take the on-call shift",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=say%20less",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2018-06",
+      "notes": "Urban Dictionary activity runs 2017-2021 and stops."
+    },
+    {
+      "term": "screaming",
+      "meaning": "A one-word reaction meaning something is funny or appalling. Not literal.",
+      "pos": "interjection",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "screaming, the tests passed on the first try",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=screaming"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2021-06",
+      "notes": "Functions as a standalone reaction, usually opening a message."
+    },
+    {
+      "term": "side quest",
+      "meaning": "An unplanned detour away from what you were actually supposed to be doing.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "went to fix a typo and ended up on a two hour side quest",
+      "sources": [
+        "https://knowyourmeme.com/memes/side-quests-slang",
+        "https://www.urbandictionary.com/define.php?term=side%20quest"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-06",
+      "notes": "Six exact Urban Dictionary entries spread from 2021 to June 2026 — genuinely continuous activity rather than a spike, which is rare and is the strongest kind of live signal."
+    },
+    {
+      "term": "sigma",
+      "meaning": "A supposedly lone-wolf high achiever. Used ironically far more than sincerely.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
+      "example": "sigma behaviour to review your own pull request",
+      "sources": [
+        "https://www.vice.com/en/article/gen-z-hates-these-popular-words-for-being-insanely-cringe/",
+        "https://www.pearson.com/international-schools/international-schools-blog/2026/02/gen-alpha-slang-international-school-teachers-should-know.html",
+        "https://www.edweek.org/leadership/the-most-popular-kid-slang-in-classrooms-from-the-annoying-to-the-concerning/2026/07"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2022-06",
+      "notes": "Third on the March 2026 Preply cringe list at 32%. Teachers surveyed by EdWeek in mid-2026 group it with manosphere vocabulary such as mogging and looksmaxxing rather than with ordinary slang, which is worth knowing before deploying it as a joke."
+    },
+    {
+      "term": "simp",
+      "meaning": "Someone excessively attentive to a person who is not interested.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "stop simping for that javascript framework",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=simp",
+        "https://slangify.me/blog/gen-z-slang-2026-15-terms-you-need-to-know-before-it-s-too-late"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2020-06",
+      "notes": "Clean 2020 spike then nothing. Reported as passé and reductive."
+    },
+    {
+      "term": "skibidi",
+      "meaning": "A nonsense intensifier. Can mean good, bad, or nothing at all.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
+      "example": "that was a skibidi deployment and i mean that badly",
+      "sources": [
+        "https://www.vice.com/en/article/gen-z-hates-these-popular-words-for-being-insanely-cringe/",
+        "https://www.pearson.com/international-schools/international-schools-blog/2026/02/gen-alpha-slang-international-school-teachers-should-know.html",
+        "https://gabb.com/blog/teen-slang/",
+        "https://www.edweek.org/leadership/the-most-popular-kid-slang-in-classrooms-from-the-annoying-to-the-concerning/2026/07"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-08",
+      "notes": "Second on the March 2026 Preply cringe list at 38%. Every Urban Dictionary entry dates from 2023. Teachers still report hearing it in mid-2026, but EdWeek describes it as having settled into 'common classroom rotation' — that is ordinary vocabulary, not live slang."
+    },
+    {
+      "term": "slaps",
+      "meaning": "Is extremely good, especially of music.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "the changelog for this release genuinely slaps",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=slaps",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2019-06",
+      "notes": "Urban Dictionary dating is diffuse, but every 2026 source that lists it is a parent guide."
+    },
+    {
+      "term": "slay",
+      "meaning": "To do something extremely well.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "slay, the tests finally pass",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=slay",
+        "https://gabb.com/blog/teen-slang/",
+        "https://www.ef.com/wwen/blog/language/english-slang-2026/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2022-10"
+    },
+    {
+      "term": "slop",
+      "meaning": "Low-quality content churned out in bulk, usually by AI.",
+      "pos": "noun",
+      "youth_status": "fading",
+      "adult_read": "cutting-edge",
+      "band": "cringe-zone",
+      "example": "the docs site is now about ninety percent slop",
+      "sources": [
+        "https://www.theringer.com/2025/12/17/pop-culture/ai-slop-meaning-meme-examples-images-word-of-the-year",
+        "https://www.thecue.media/word-of-the-year-2025-round-up-from-slop-to-rage-bait/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2025-11",
+      "notes": "Merriam-Webster word of the year 2025; Macquarie picked AI slop for both of its 2025 awards. Three dictionaries in one season is maximum adult attention."
+    },
+    {
+      "term": "smooth brain",
+      "meaning": "Someone whose thinking shows no visible complexity.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "unknown",
+      "band": "fossil",
+      "example": "pure smooth brain move deploying that at 5pm on a friday",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=smooth%20brain",
+        "https://www.gamers-dating.com/resources/gaming-slang-glossary"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2020-06",
+      "notes": "Peaked 2019-2021 in gaming and finance forums. Never crossed into general adult awareness, which is why it reads as fossil rather than cringe."
+    },
+    {
+      "term": "snatched",
+      "meaning": "Looking extremely good.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "the new landing page is snatched",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=snatched"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2018-06"
+    },
+    {
+      "term": "sorry not sorry",
+      "meaning": "An apology that is not one.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "reverted the whole branch, sorry not sorry",
+      "sources": [
+        "https://www.vice.com/en/article/gen-z-hates-these-popular-words-for-being-insanely-cringe/"
+      ],
+      "checked": "2026-08-05",
+      "notes": "Third on the March 2026 Preply cringe list."
+    },
+    {
+      "term": "spill the tea",
+      "meaning": "Share the gossip.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "spill the tea about the reorg",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=spill%20the%20tea",
+        "https://slangify.me/blog/gen-z-slang-2026-15-terms-you-need-to-know-before-it-s-too-late"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2018-06",
+      "notes": "Reported as phased out — heard too many times, too theatrical."
+    },
+    {
+      "term": "stan",
+      "meaning": "To be an intense fan of something.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "i stan a well-written changelog",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=stan",
+        "https://gabb.com/blog/teen-slang/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2019-06"
+    },
+    {
+      "term": "standing on business",
+      "meaning": "Following through on something seriously, holding your position.",
+      "pos": "phrase",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "said i would write tests and i am standing on business",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=standing%20on%20business",
+        "https://sumsumsum.com/list/gen-z-slang-2026",
+        "https://gabb.com/blog/teen-slang/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2024-06"
+    },
+    {
+      "term": "sus",
+      "meaning": "Suspicious.",
+      "pos": "adj",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "that commit at 3am is deeply sus",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=sus",
+        "https://gabb.com/blog/teen-slang/",
+        "https://www.bark.us/blog/teen-text-speak-codes-every-parent-should-know/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2020-09",
+      "notes": "Peaked with Among Us in 2020 and never recovered."
+    },
+    {
+      "term": "swag",
+      "meaning": "Style or confidence.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "reviewing pull requests with maximum swag",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=swag"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2012-06"
+    },
+    {
+      "term": "the ick",
+      "meaning": "A sudden loss of attraction caused by something very small.",
+      "pos": "noun",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "got the ick watching him mix tabs and spaces in one file",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=the%20ick",
+        "https://www.weareteachers.com/teen-slang/",
+        "https://gabb.com/blog/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2023-06",
+      "notes": "Urban Dictionary entries run from 2005 to 2025 with no clean peak, so the dates say nothing about the current sense. Reality TV pushed it fully mainstream and every 2026 source listing it is aimed at parents."
+    },
+    {
+      "term": "touch grass",
+      "meaning": "Go outside. Told to someone too invested in something online.",
+      "pos": "phrase",
+      "youth_status": "fading",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "arguing about tabs again, touch grass",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=touch%20grass"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2022-06"
+    },
+    {
+      "term": "tuff",
+      "meaning": "Cool or impressive. Occasionally the exact opposite, meaning unfortunate.",
+      "pos": "adj",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "that's tuff, the whole environment is gone",
+      "sources": [
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1",
+        "https://www.weareteachers.com/teen-slang/",
+        "https://www.classpop.com/magazine/gen-alpha-slang"
+      ],
+      "checked": "2026-08-10",
+      "notes": "Flagged as a 2026 addition by WeAreTeachers. Carries two nearly opposite senses — that's tuff can mean that is excellent or that is a shame — and only tone separates them. Urban Dictionary dating is unusable; the 1950s respelling of tough dominates."
+    },
+    {
+      "term": "twin",
+      "meaning": "A way of addressing a close friend.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "twin, the build has been red since tuesday",
+      "sources": [
+        "https://gabb.com/blog/teen-slang/",
+        "https://www.urbandictionary.com/define.php?term=twin"
+      ],
+      "checked": "2026-08-10",
+      "notes": "A vocative rather than a description — it goes at the start or end of a sentence. Variant twizzy. Urban Dictionary dating is useless because the literal sense dominates every result."
+    },
+    {
+      "term": "unc",
+      "meaning": "An older person, or someone acting older than they actually are.",
+      "pos": "noun",
+      "youth_status": "live",
+      "adult_read": "unknown",
+      "band": "live",
+      "example": "unc behaviour to ask for the meeting minutes as a pdf",
+      "sources": [
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1",
+        "https://www.weareteachers.com/teen-slang/",
+        "https://gabb.com/blog/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "notes": "Short for uncle, and usually teasing rather than hostile. Urban Dictionary's entries are all 2005-2012 and describe an unrelated sense, so they should be ignored."
+    },
+    {
+      "term": "understood the assignment",
+      "meaning": "Did exactly what the situation called for.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "whoever wrote this error message understood the assignment",
+      "sources": [
+        "https://www.weareteachers.com/teen-slang/",
+        "https://sumsumsum.com/list/gen-z-slang-2026"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2021-10",
+      "notes": "A late-2021 awards-season phrase. It has no exact Urban Dictionary entry at all, yet it appears in most 2026 adult-facing slang lists — which is precisely the shape of a cringe-zone term."
+    },
+    {
+      "term": "vibe check",
+      "meaning": "An assessment of someone's mood or energy.",
+      "pos": "phrase",
+      "youth_status": "dead",
+      "adult_read": "current",
+      "band": "cringe-zone",
+      "example": "vibe check before we open the retro",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=vibe%20check",
+        "https://slangify.me/blog/gen-z-slang-2026-15-terms-you-need-to-know-before-it-s-too-late"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2019-09",
+      "notes": "Eight of ten Urban Dictionary entries are from 2019. Reported as done — people do it implicitly now."
+    },
+    {
+      "term": "washed",
+      "meaning": "Past your prime, no longer good at something.",
+      "pos": "adj",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "i am completely washed at mental arithmetic now",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=washed",
+        "https://www.huffingtonpost.co.uk/entry/teen-slang-2026-parent-guide_uk_69b9834de4b09852c282cba1",
+        "https://sumsumsum.com/list/gen-z-slang-2026"
+      ],
+      "checked": "2026-08-05",
+      "notes": "Long-standing in sports usage, revived generally. Urban Dictionary dating is diffuse and unusable."
+    },
+    {
+      "term": "wifey",
+      "meaning": "A girlfriend or wife, framed as marriage material.",
+      "pos": "noun",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "wifey says i have to close the laptop",
+      "sources": [
+        "https://www.vice.com/en/article/gen-z-hates-these-popular-words-for-being-insanely-cringe/",
+        "https://www.urbandictionary.com/define.php?term=wifey"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2005-06",
+      "notes": "Fifth on the March 2026 Preply cringe list."
+    },
+    {
+      "term": "yap",
+      "meaning": "To talk far too much. A yapper is someone who does it constantly.",
+      "pos": "verb",
+      "youth_status": "live",
+      "adult_read": "current",
+      "band": "live",
+      "example": "sorry for the yap, anyway the deploy failed",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=yap",
+        "https://gabb.com/blog/teen-slang/",
+        "https://www.bark.us/blog/teen-text-speak-codes-every-parent-should-know/"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2024-03"
+    },
+    {
+      "term": "yeet",
+      "meaning": "To throw something with force, or the noise you make while doing it.",
+      "pos": "verb",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "yeeted the whole feature branch into the bin",
+      "sources": [
+        "https://www.urbandictionary.com/define.php?term=yeet",
+        "https://www.weareteachers.com/teen-slang/"
+      ],
+      "checked": "2026-08-10",
+      "peaked": "2018-06",
+      "notes": "Urban Dictionary entries run 2014-2019, concentration 0.90, and stop dead. Now firmly a millennial-uncle word."
+    },
+    {
+      "term": "yolo",
+      "meaning": "You only live once. Justification for a bad decision.",
+      "pos": "interjection",
+      "youth_status": "dead",
+      "adult_read": "dated",
+      "band": "fossil",
+      "example": "deploying on a friday, yolo",
+      "sources": [
+        "https://www.vice.com/en/article/gen-z-hates-these-popular-words-for-being-insanely-cringe/",
+        "https://www.urbandictionary.com/define.php?term=yolo"
+      ],
+      "checked": "2026-08-05",
+      "peaked": "2012-09",
+      "notes": "Tenth on the March 2026 Preply cringe list. Peaked 2012-2014."
+    }
+  ]
+}

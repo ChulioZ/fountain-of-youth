@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "checked": "2026-08-05",
+    "note": "Constructions and register rules. These age far more slowly than vocabulary — a rebuild of pack.json rarely needs to touch this file."
+  },
+  "patterns": [
+    {
+      "id": "not-me-verbing",
+      "form": "not me {verb}ing {object}",
+      "use": "Self-deprecating admission of something mildly embarrassing you did.",
+      "example_in": "I accidentally deployed straight to production.",
+      "example_out": "not me pushing to prod on a friday",
+      "band": "cringe-zone",
+      "notes": "Works on actions, not states. Never takes a subject."
+    },
+    {
+      "id": "the-way",
+      "form": "the way {clause}",
+      "use": "Incredulity at something absurd. Opens the sentence.",
+      "example_in": "It is remarkable that the tests only fail on CI.",
+      "example_out": "the way it only fails on ci",
+      "band": "live"
+    },
+    {
+      "id": "x-coded",
+      "form": "{subject} is so {x}-coded",
+      "use": "Categorising something by the vibe it gives off rather than what it is.",
+      "example_in": "This documentation feels like it was written by a lawyer.",
+      "example_out": "this readme is so legal-department-coded",
+      "band": "live"
+    },
+    {
+      "id": "no-bc",
+      "form": "no bc {clause}",
+      "use": "Earnest agreement or follow-up. Signals you actually mean the next part.",
+      "example_in": "Genuinely though, the new API is much better.",
+      "example_out": "no bc the new api actually goes hard",
+      "band": "live"
+    },
+    {
+      "id": "why-is-x-verbing",
+      "form": "why is {noun} {verb}ing",
+      "use": "Bewildered complaint. Rhetorical — no answer expected.",
+      "example_in": "I don't understand why the build takes eleven minutes.",
+      "example_out": "why is the build taking eleven minutes",
+      "band": "live"
+    },
+    {
+      "id": "bro-thought",
+      "form": "bro thought {clause}",
+      "use": "Mocking someone's misplaced confidence, including your own.",
+      "example_in": "I genuinely believed that would work first try.",
+      "example_out": "bro thought that would work first try",
+      "band": "live"
+    },
+    {
+      "id": "tautological-emphasis",
+      "form": "the {noun} is {noun}ing",
+      "use": "Emphasis by stating the obvious. Approving.",
+      "example_in": "The caching layer is doing exactly what it should.",
+      "example_out": "the cache is caching",
+      "band": "live"
+    },
+    {
+      "id": "maxxing",
+      "form": "{noun}maxxing",
+      "use": "Optimising one variable to an unreasonable degree.",
+      "example_in": "I've been obsessively reducing the bundle size.",
+      "example_out": "been bundlesizemaxxing all week",
+      "band": "live"
+    },
+    {
+      "id": "so-back-so-over",
+      "form": "we are so back / it's so over",
+      "use": "Binary doom or triumph about something minor. The pair oscillates hourly.",
+      "example_in": "The tests pass again after two days of failures.",
+      "example_out": "tests are green. we are so back",
+      "band": "cringe-zone"
+    },
+    {
+      "id": "me-when",
+      "form": "me when {clause}",
+      "use": "Framing a reaction as a caption. Often has no verb after it.",
+      "example_in": "This is how I react when someone asks for an estimate.",
+      "example_out": "me when someone asks for an estimate",
+      "band": "cringe-zone"
+    },
+    {
+      "id": "in-my-x-era",
+      "form": "in my {noun} era",
+      "use": "Describing a current phase as if it were a documented life stage.",
+      "example_in": "I'm doing a lot of documentation work at the moment.",
+      "example_out": "in my writing-documentation era",
+      "band": "cringe-zone"
+    },
+    {
+      "id": "its-the-x-for-me",
+      "form": "it's the {x} for me",
+      "use": "Singling out the one detail that defines the whole thing.",
+      "example_in": "What really gets me is the eleven-second startup time.",
+      "example_out": "it's the eleven second startup for me",
+      "band": "cringe-zone"
+    },
+    {
+      "id": "hits-different",
+      "form": "{subject} hits different",
+      "use": "Something is better in a specific context.",
+      "example_in": "A green build is especially satisfying on a Friday.",
+      "example_out": "a green build on friday hits different",
+      "band": "cringe-zone"
+    },
+    {
+      "id": "main-character",
+      "form": "{noun} main character energy",
+      "use": "Behaving as though you are the protagonist.",
+      "example_in": "He replied-all to the entire company.",
+      "example_out": "replying all to the whole company is main character energy",
+      "band": "fossil"
+    },
+    {
+      "id": "living-rent-free",
+      "form": "{x} lives rent free in my head",
+      "use": "Something you cannot stop thinking about.",
+      "example_in": "I keep thinking about that one variable name.",
+      "example_out": "that variable name lives rent free in my head",
+      "band": "fossil"
+    },
+    {
+      "id": "tell-me-without",
+      "form": "tell me {x} without telling me {x}",
+      "use": "Inviting an indirect demonstration.",
+      "example_in": "Show me you've never used this codebase, indirectly.",
+      "example_out": "tell me you've never opened this repo without telling me you've never opened this repo",
+      "band": "fossil",
+      "notes": "Peaked around 2021. Deploy only when maximum cringe is the goal."
+    },
+    {
+      "id": "and-thats-on",
+      "form": "and that's on {x}",
+      "use": "Full-stop emphasis after an assertion.",
+      "example_in": "The migration is finished, and I stand by that.",
+      "example_out": "migration's done and that's on periodt",
+      "band": "fossil"
+    }
+  ],
+  "register_rules": [
+    {
+      "id": "lowercase",
+      "rule": "Write everything lowercase. Capitals are reserved for genuine shouting, and reading as shouty is worse than reading as lazy.",
+      "example_in": "The Deployment Failed Again.",
+      "example_out": "the deployment failed again"
+    },
+    {
+      "id": "no-terminal-period",
+      "rule": "Drop the full stop at the end of a message. A terminal period reads as anger or passive aggression.",
+      "example_in": "I'll look at it tomorrow.",
+      "example_out": "i'll look at it tomorrow"
+    },
+    {
+      "id": "drop-copula",
+      "rule": "Delete the linking verb where the meaning survives without it.",
+      "example_in": "This deploy is completely cooked.",
+      "example_out": "this deploy cooked"
+    },
+    {
+      "id": "reaction-first",
+      "rule": "Lead with the emotional reaction, then supply the fact. Adults do this in the opposite order.",
+      "example_in": "The database migration failed, which is frustrating.",
+      "example_out": "screaming. the migration failed"
+    },
+    {
+      "id": "fragment",
+      "rule": "Prefer fragments to full sentences. Split anything with a subordinate clause into two pieces.",
+      "example_in": "Although I tested it locally, it broke in staging.",
+      "example_out": "tested it locally. broke in staging anyway"
+    },
+    {
+      "id": "stakes-inversion",
+      "rule": "Describe trivial things catastrophically and serious things flatly. The mismatch is where the humour lives.",
+      "example_in": "I made a small typo in the config file.",
+      "example_out": "one typo in the config and my entire life is over"
+    },
+    {
+      "id": "drop-hedges",
+      "rule": "Remove I think, perhaps, it seems, somewhat, rather. Youth register asserts and then walks it back separately, rather than hedging inline.",
+      "example_in": "I think this might perhaps be somewhat slow.",
+      "example_out": "this is slow. like actually slow",
+      "caution": "Only drop hedges about how confident you are in a FACT. A hedge that marks something as a proposal rather than a decision has to survive — turning 'I think we should roll back' into 'rolling it back' announces a decision nobody made. Keep the proposal, drop the padding: 'should we just roll it back'."
+    },
+    {
+      "id": "emoji-restraint",
+      "rule": "At most one emoji, and prefer 💀 over 😂. The crying-laughing face is the single strongest marker of an adult writing.",
+      "example_in": "That's hilarious! 😂😂😂",
+      "example_out": "💀"
+    },
+    {
+      "id": "elongation",
+      "rule": "Stretch a vowel for emphasis, sparingly, and only on short words.",
+      "example_in": "That is very good.",
+      "example_out": "that's soo good"
+    },
+    {
+      "id": "no-slang-stacking",
+      "rule": "One slang term per clause at most. Stacking three into a sentence is the clearest sign of an adult performing youth rather than writing as one — unless maximum cringe is explicitly the goal.",
+      "example_in": "No cap that deploy was lowkey fire, slay.",
+      "example_out": "that deploy actually went hard"
+    }
+  ]
+}

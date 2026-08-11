@@ -10,11 +10,7 @@ allowed-tools: WebSearch, WebFetch, Bash, Read, Write, Edit, Glob
 
 You are rebuilding `data/pack.json` — the vocabulary layer every other skill in this plugin reads. Quality here determines quality everywhere else.
 
-```!
-cd "${CLAUDE_SKILL_DIR}/../.." 2>/dev/null && { echo "PLUGIN_ROOT=$(pwd)"; ls -1 data/; } || echo "PLUGIN_ROOT=NOT_FOUND"
-```
-
-That is the real resolved plugin root. All paths below are relative to it. If it says `NOT_FOUND`, stop — you cannot write the pack without knowing where it lives.
+This is a maintainer tool: run it from a checkout of the repository, not from an installed copy. Every path below is relative to the repository root, and `data/SCHEMA.md` plus `scripts/validate_pack.py` should both be visible from there. If they aren't, stop and say so — you cannot write the pack without knowing where it lives.
 
 Read `data/SCHEMA.md` before starting, and [`reference.md`](reference.md) for the source playbook and the search angles.
 
@@ -91,11 +87,14 @@ Merge into `data/pack.json`. Rules:
 - `example` should be about something mundane: a deploy, homework, laundry. The comedy is register mismatch, not subject matter.
 - Set `avoid: true` plus a `notes` explanation for anything slur-adjacent or with a bigoted origin. Never include actual slurs. See the content policy in [`CONTRIBUTING.md`](../../CONTRIBUTING.md).
 
-Validate before you finish:
+Validate before you finish, then mirror the result into the skills that read it:
 
 ```bash
 python3 scripts/validate_pack.py
+python3 scripts/sync_packs.py
 ```
+
+**Both commands, in that order, every time.** `data/` is the canonical copy, but each consumer skill carries its own copy under `skills/<name>/data/` — that is the only path shape every runtime resolves the same way. Skip the sync and the packaged plugin ships stale vocabulary while the repo looks correct. CI fails the PR if you forget.
 
 Fix every error. Then report to the user:
 

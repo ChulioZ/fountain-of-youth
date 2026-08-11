@@ -55,11 +55,13 @@ the data files split the same way:
 - **`data/pack.json`** / **`data/pack.de.json`** — vocabulary. volatile, rebuilt by `/slang-pack`
 - **`data/patterns.json`** — constructions and register rules. stable for years
 
+yes, every pack appears twice — once in `data/`, once inside each skill that reads it. that's on purpose. a skill can only depend on files inside its own directory, because that's the one path shape every runtime resolves the same way. reach for `../../data` instead and it works in claude code and quietly dies in a normal chat, where the skill loads fine and then can't find its own vocabulary. `data/` is canonical, `scripts/sync_packs.py` writes the copies, ci fails the pr if they drift
+
 that split does way more work than it looks like. vocabulary is the volatile half, the half a model gets wrong. sentence *shape* — lowercase, dropped copula, reaction before fact, no terminal period — is stable and thickly attested. so the pack brings the volatile half and the model brings the stable half. zero slang terms with correct register beats five terms with adult syntax. every time
 
 ## deutsch
 
-there's a german pack too. 33 terms, same machinery. the skills pick the pack from whatever language you write in
+there's a german pack too. 100 terms, same machinery. the skills pick the pack from whatever language you write in
 
 ```
 /slangify Das Deployment ist wegen eines Konfigurationsfehlers fehlgeschlagen.
